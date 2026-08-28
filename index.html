@@ -260,6 +260,7 @@
     <div class="stat"><span class="emoji">💪</span><span class="num">~90</span><span class="label">támogató fogott össze, hogy nyáron is hűvös legyen a suliban</span></div>
     <div class="stat"><span class="emoji">🎹</span><span class="num">24</span><span class="label">támogatásból érkezett az új zongora a nagyterembe</span></div>
     <div class="stat"><span class="emoji">📍</span><span class="num">5+</span><span class="label">helyszín: Schwedenplatz, Donaustadt, Seestadt, Baden és társai</span></div>
+    <div class="stat" data-bmi-metric="600-participants"><span class="emoji">👥</span><span class="num">600+</span><span class="label">résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken</span></div>
   </div>
   <p class="stats-note">Sőt: a farsangi bál teltházas volt, a Rumini-előadás minden jegye elkelt, és az ORF egész évben rólunk írt! 📰</p>
 </section>
@@ -626,72 +627,5 @@
     }
   }
 </script>
-
-<!-- bmi-600-participants-card -->
-<script>
-(() => {
-  const addParticipantsCard = () => {
-    if (document.querySelector('[data-bmi-metric="600-participants"]')) return;
-
-    const elements = [...document.querySelectorAll('body *')];
-    const locationLeaf = elements.find(el => {
-      const text = (el.textContent || '').replace(/\s+/g, ' ').trim();
-      if (!text.includes('helyszín:') || !text.includes('Schwedenplatz')) return false;
-      return ![...el.children].some(child => {
-        const childText = (child.textContent || '').replace(/\s+/g, ' ').trim();
-        return childText.includes('helyszín:') && childText.includes('Schwedenplatz');
-      });
-    });
-    if (!locationLeaf) return;
-
-    let sourceCard = locationLeaf;
-    while (sourceCard && sourceCard.parentElement) {
-      const style = getComputedStyle(sourceCard);
-      const rect = sourceCard.getBoundingClientRect();
-      const dashed = [style.borderTopStyle, style.borderRightStyle, style.borderBottomStyle, style.borderLeftStyle].includes('dashed');
-      if (dashed && rect.width > 120 && rect.height > 120) break;
-      sourceCard = sourceCard.parentElement;
-    }
-    if (!sourceCard || !sourceCard.parentElement) return;
-
-    const card = sourceCard.cloneNode(true);
-    card.setAttribute('data-bmi-metric', '600-participants');
-
-    const all = [card, ...card.querySelectorAll('*')];
-    const deepestExact = value => all.find(el => {
-      const text = (el.textContent || '').replace(/\s+/g, ' ').trim();
-      if (text !== value) return false;
-      return ![...el.children].some(child => (child.textContent || '').replace(/\s+/g, ' ').trim() === value);
-    });
-
-    const pin = deepestExact('📍');
-    if (pin) pin.textContent = '👥';
-
-    const value = deepestExact('5+');
-    if (value) value.textContent = '600+';
-
-    const desc = all.find(el => {
-      const text = (el.textContent || '').replace(/\s+/g, ' ').trim();
-      if (!text.includes('helyszín:') || !text.includes('Schwedenplatz')) return false;
-      return ![...el.children].some(child => {
-        const childText = (child.textContent || '').replace(/\s+/g, ' ').trim();
-        return childText.includes('helyszín:') && childText.includes('Schwedenplatz');
-      });
-    });
-    if (desc) {
-      desc.textContent = 'résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken';
-    }
-
-    sourceCard.parentElement.appendChild(card);
-  };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', addParticipantsCard, { once: true });
-  } else {
-    addParticipantsCard();
-  }
-})();
-</script>
-
 </body>
 </html>
