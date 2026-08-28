@@ -1,0 +1,47 @@
+name: Update participants metric to 1500+
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-1500-participants.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update participants card to 1500+
+        shell: python
+        run: |
+          from pathlib import Path
+
+          path = Path('index.html')
+          html = path.read_text(encoding='utf-8')
+
+          replacements = {
+              'bmi-600-participants-card': 'bmi-1500-participants-card',
+              '600-participants': '1500-participants',
+              "if (value) value.textContent = '600+';": "if (value) value.textContent = '1500+';",
+              "desc.textContent = 'résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken';": "desc.textContent = 'egyéni résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken';",
+          }
+
+          for old, new in replacements.items():
+              if old not in html:
+                  raise SystemExit(f'Expected text not found: {old}')
+              html = html.replace(old, new)
+
+          path.write_text(html, encoding='utf-8')
+
+      - name: Commit change and remove one-shot workflow
+        run: |
+          rm -f .github/workflows/update-1500-participants.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html .github/workflows/update-1500-participants.yml
+          git diff --cached --quiet || git commit -m "Update annual participants metric to 1500+"
+          git push
