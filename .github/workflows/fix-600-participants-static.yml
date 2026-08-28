@@ -1,0 +1,59 @@
+name: Fix 600+ participants metric
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fix-600-participants-static.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make 600+ participants card static
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+
+          path = Path('index.html')
+          html = path.read_text(encoding='utf-8')
+
+          html, removed = re.subn(
+              r'\n*<!-- bmi-600-participants-card -->\s*<script>.*?</script>\s*(?=</body>)',
+              '\n',
+              html,
+              count=1,
+              flags=re.S,
+          )
+
+          anchor = '    <div class="stat"><span class="emoji">📍</span><span class="num">5+</span><span class="label">helyszín: Schwedenplatz, Donaustadt, Seestadt, Baden és társai</span></div>'
+          card = '    <div class="stat" data-bmi-metric="600-participants"><span class="emoji">👥</span><span class="num">600+</span><span class="label">résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken</span></div>'
+
+          if card not in html:
+              if anchor not in html:
+                  raise SystemExit('Stats anchor not found')
+              html = html.replace(anchor, anchor + '\n' + card, 1)
+
+          if '<!-- bmi-600-participants-card -->' in html:
+              raise SystemExit('Dynamic 600+ metric script still present')
+          if html.count('data-bmi-metric="600-participants"') != 1:
+              raise SystemExit('Expected exactly one static 600+ metric')
+          if '600+</span><span class="label">résztvevő — kicsik és nagyok' not in html:
+              raise SystemExit('600+ metric content validation failed')
+
+          path.write_text(html, encoding='utf-8')
+
+      - name: Commit change and remove one-shot workflow
+        run: |
+          rm -f .github/workflows/fix-600-participants-static.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html .github/workflows/fix-600-participants-static.yml
+          git diff --cached --quiet || git commit -m "Make 600+ participants metric static"
+          git push
