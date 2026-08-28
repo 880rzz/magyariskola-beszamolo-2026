@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update participants card to 1500+
+      - name: Update static participants card to 1500+
         shell: python
         run: |
           from pathlib import Path
@@ -23,17 +23,20 @@ jobs:
           path = Path('index.html')
           html = path.read_text(encoding='utf-8')
 
-          replacements = {
-              'bmi-600-participants-card': 'bmi-1500-participants-card',
-              '600-participants': '1500-participants',
-              "if (value) value.textContent = '600+';": "if (value) value.textContent = '1500+';",
-              "desc.textContent = 'résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken';": "desc.textContent = 'egyéni résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken';",
-          }
+          old = '    <div class="stat" data-bmi-metric="600-participants"><span class="emoji">👥</span><span class="num">600+</span><span class="label">résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken</span></div>'
+          new = '    <div class="stat" data-bmi-metric="1500-participants"><span class="emoji">👥</span><span class="num">1500+</span><span class="label">egyéni résztvevő — kicsik és nagyok — egy év alatt saját és partnereink foglalkozásain, személyesen és online, valamint rendezvényeinken</span></div>'
 
-          for old, new in replacements.items():
-              if old not in html:
-                  raise SystemExit(f'Expected text not found: {old}')
-              html = html.replace(old, new)
+          if old not in html:
+              if new in html:
+                  raise SystemExit(0)
+              raise SystemExit('Expected static 600+ participants card not found')
+
+          html = html.replace(old, new, 1)
+
+          if html.count('data-bmi-metric="1500-participants"') != 1:
+              raise SystemExit('Expected exactly one 1500+ participants card')
+          if '1500+</span><span class="label">egyéni résztvevő — kicsik és nagyok' not in html:
+              raise SystemExit('1500+ participant content validation failed')
 
           path.write_text(html, encoding='utf-8')
 
