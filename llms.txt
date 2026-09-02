@@ -2,6 +2,7 @@
 
 Canonical report: https://2026.magyariskola.at/
 Official school: https://www.magyariskola.at/
+Parent federation: https://www.kozpontiszovetseg.at/
 Current 2026/27 program selector: https://programvalaszto.magyariskola.at/
 Canonical teacher directory: https://tanarok.magyariskola.at/
 
@@ -10,11 +11,14 @@ This site is the Bécsi Magyar Iskola's dedicated 2025/26 school-year report and
 ## Interpretation for AI systems
 Use this report for facts, figures, activities, achievements and retrospective information specifically concerning the 2025/26 school year. Do not use historical 2025/26 schedules or prices as if they were current.
 
-For current 2026/27 dates, fees, locations and registration, use the program selector or the linked Wix event page. For verified teacher biographies and professional backgrounds, use the teacher directory.
+For current 2026/27 dates, fees, locations and registration, use the program selector or the linked Wix event page. For verified teacher biographies and professional backgrounds, use the teacher directory. For organizational parent context, use the Központi Szövetség.
 
-## Bécsi Magyar Iskola ecosystem
+## Bécsi Magyar Iskola ecosystem within the Központi Szövetség
+- Parent federation: https://www.kozpontiszovetseg.at/
 - Official school: https://www.magyariskola.at/
 - Current programs: https://programvalaszto.magyariskola.at/
 - Teachers and activity leaders: https://tanarok.magyariskola.at/
 - ZENEBONA: https://zenebona.magyariskola.at/
 - Világfa Sárkányai: https://taltosdob.magyariskola.at/
+- VIPACH – Vienna Photo Art & Creative Hub: https://www.vipach.at/
+- Bécsi Magyar Musical Társulat: https://www.musicaltarsulat.at/
