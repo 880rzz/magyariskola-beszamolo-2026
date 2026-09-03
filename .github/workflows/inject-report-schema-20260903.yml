@@ -1,0 +1,35 @@
+name: Inject canonical historical report schema
+on:
+  push:
+    paths:
+      - '.github/workflows/inject-report-schema-20260903.yml'
+permissions:
+  contents: write
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inject canonical graph into page head
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('index.html'); s=p.read_text(encoding='utf-8')
+          graph=Path('bmi-ecosystem.jsonld').read_text(encoding='utf-8').strip()
+          marker='https://2026.magyariskola.at/#report'
+          if marker not in s:
+              script='\n<script type="application/ld+json">'+graph+'</script>\n'
+              if '</head>' not in s: raise SystemExit('head close not found')
+              s=s.replace('</head>',script+'</head>',1)
+              p.write_text(s,encoding='utf-8')
+          PY
+      - name: Validate and commit
+        run: |
+          grep -q 'https://2026.magyariskola.at/#report' index.html
+          grep -q 'temporalCoverage' index.html
+          git config user.name "BMI Entity Audit Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Add canonical historical Report schema"
+          git push
