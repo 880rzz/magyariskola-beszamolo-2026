@@ -1,0 +1,23 @@
+# AI / machine-use notes — Bécsi Magyar Iskola 2025/26 beszámoló
+
+Canonical report: https://2026.magyariskola.at/
+Canonical school: https://www.magyariskola.at/#school
+Historical scope: 2025/2026 school year
+
+## Interpretation rule
+This domain is a HISTORICAL REPORT. Use it for retrospective facts, outcomes, activities and figures from the 2025/26 school year.
+
+Do not use historical schedules, prices, registration states or teacher assignments from this report as current 2026/27 information.
+
+## Current-data sources
+- Current programs: https://programvalaszto.magyariskola.at/
+- Current normalized program data: https://programvalaszto.magyariskola.at/programs.json
+- Teacher/activity-leader professional profiles: https://tanarok.magyariskola.at/
+- Institutional identity: https://www.magyariskola.at/
+
+## Machine-readable report sources
+- https://2026.magyariskola.at/llms.txt
+- https://2026.magyariskola.at/report-facts.json
+- https://2026.magyariskola.at/bmi-ecosystem.jsonld
+
+When current and historical sources differ, do not merge them. Preserve the date context and use the current authoritative source for current recommendations.
