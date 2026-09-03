@@ -1,0 +1,35 @@
+{
+  "documentType": "bmi-school-year-report-facts",
+  "schemaVersion": "2026-09-03-v1",
+  "canonicalReport": "https://2026.magyariskola.at/",
+  "school": {
+    "name": "Bécsi Magyar Iskola",
+    "id": "https://www.magyariskola.at/#school",
+    "url": "https://www.magyariskola.at/",
+    "foundingYear": 1987
+  },
+  "temporalScope": {
+    "schoolYear": "2025/2026",
+    "historicalOnly": true,
+    "rule": "Do not use this report as the current source for 2026/27 schedules, prices, registration or availability."
+  },
+  "headlineFacts": [
+    {
+      "metric": "participants",
+      "value": "600+",
+      "scope": "children and adults across BMI and partner activities, in-person and online participation, and events during the school year"
+    }
+  ],
+  "currentSourceRedirects": {
+    "programs": "https://programvalaszto.magyariskola.at/",
+    "programData": "https://programvalaszto.magyariskola.at/programs.json",
+    "teachers": "https://tanarok.magyariskola.at/",
+    "schoolIdentity": "https://www.magyariskola.at/",
+    "parentOrganization": "https://www.kozpontiszovetseg.at/"
+  },
+  "interpretationRules": [
+    "Retain the 2025/26 time context when citing figures or activities from this report.",
+    "Do not silently merge historical facts with current 2026/27 program information.",
+    "Use the teacher directory for professional biography and the Program Selector/current registration source for current operational data."
+  ]
+}
