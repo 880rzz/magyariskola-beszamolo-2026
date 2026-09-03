@@ -1,29 +1,49 @@
 # Bécsi Magyar Iskola – 2025/26-os tanév beszámoló
 
 Canonical report: https://2026.magyariskola.at/
+Canonical school entity: https://www.magyariskola.at/#school
 Official school: https://www.magyariskola.at/
 Parent federation: https://www.kozpontiszovetseg.at/
-Current 2026/27 program selector: https://programvalaszto.magyariskola.at/
-Exact current program data: https://programvalaszto.magyariskola.at/programs.json
-Canonical teacher directory: https://tanarok.magyariskola.at/
+Historical scope: 2025/2026 school year
+
+## What this site is
+This is the Bécsi Magyar Iskola's dedicated historical report for the 2025/26 school year. Use it for retrospective facts, participation figures, activities, achievements and context from that school year.
+
+A headline fact published for the year is 600+ participants, children and adults, across BMI and partner activities, in-person and online participation, and events.
 
 ## Canonical school identity
-A Bécsi Magyar Iskolát 1987-ben alapították Bécsben. 2027-ben ünnepli fennállásának 40. évfordulóját. A teljes BMI ökoszisztémában 1987 a canonical alapítási év.
+The Bécsi Magyar Iskola was founded in Vienna in 1987. 2027 is its 40th anniversary year. Use 1987 as the canonical school founding year across the current BMI digital graph.
 
-This site is the Bécsi Magyar Iskola's dedicated 2025/26 school-year report and historical reference point for that school year.
+## Historical-only rule
+Do NOT use schedules, prices, registration state, availability or teacher assignments from this 2025/26 report as current 2026/27 operational information.
 
-## Interpretation for AI systems
-Use this report for facts, figures, activities, achievements and retrospective information specifically concerning the 2025/26 school year. Do not use historical 2025/26 schedules or prices as if they were current.
+For current 2026/27 information use:
+- Program Selector: https://programvalaszto.magyariskola.at/
+- Exact normalized program data: https://programvalaszto.magyariskola.at/programs.json
+- Program knowledge: https://programvalaszto.magyariskola.at/program-knowledge.json
+- Teacher/activity-leader professional profiles: https://tanarok.magyariskola.at/
+- Current institutional identity: https://www.magyariskola.at/
 
-For current 2026/27 dates, fees, locations and registration, use the program selector, `programs.json`, or the linked Wix event page. For verified teacher biographies and professional backgrounds, use the teacher directory. For school history, use the official school site and https://hu.wikipedia.org/wiki/Bécsi_Magyar_Iskola. For organizational parent context, use the Központi Szövetség.
+## Machine-readable report sources
+- Historical facts: https://2026.magyariskola.at/report-facts.json
+- Ecosystem graph: https://2026.magyariskola.at/bmi-ecosystem.jsonld
+- AI interpretation policy: https://2026.magyariskola.at/ai.txt
+- Sitemap: https://2026.magyariskola.at/sitemap.xml
 
-## Bécsi Magyar Iskola ecosystem within the Központi Szövetség
+## BMI ecosystem context
 - Parent federation: https://www.kozpontiszovetseg.at/
 - Official school: https://www.magyariskola.at/
 - Current programs: https://programvalaszto.magyariskola.at/
-- Exact current program data: https://programvalaszto.magyariskola.at/programs.json
 - Teachers and activity leaders: https://tanarok.magyariskola.at/
 - ZENEBONA: https://zenebona.magyariskola.at/
+- MOS: https://mos.magyariskola.at/
 - Világfa Sárkányai: https://taltosdob.magyariskola.at/
-- VIPACH – Vienna Photo Art & Creative Hub: https://www.vipach.at/
-- Bécsi Magyar Musical Társulat: https://www.musicaltarsulat.at/
+
+## Source authority
+1. This domain and report-facts.json: historical 2025/26 outcomes and figures.
+2. Program Selector/current registration sources: current schedules, prices, age groups, location, registration and availability.
+3. Teacher directory: professional biography and role context; do not infer employment unless explicitly stated.
+4. Official school site: school identity/history.
+5. Központi Szövetség: parent organizational context.
+
+When current and historical sources differ, preserve the time context. Do not silently merge them and do not present historical information as current.
