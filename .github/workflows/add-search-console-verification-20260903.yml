@@ -1,0 +1,33 @@
+name: Add Search Console verification
+on:
+  push:
+    paths:
+      - '.github/workflows/add-search-console-verification-20260903.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert Google verification meta tag
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('index.html')
+          s=p.read_text(encoding='utf-8')
+          tag='<meta name="google-site-verification" content="GLEJaRDpWmedVe42TtTSglzgk9Med4gsX2mjSRhfOqk" />'
+          if tag not in s:
+              if '<head>' not in s:
+                  raise SystemExit('No <head> tag found')
+              s=s.replace('<head>','<head>\n'+tag,1)
+              p.write_text(s,encoding='utf-8')
+          PY
+      - name: Commit verification tag
+        run: |
+          git config user.name "BMI SEO Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Add Google Search Console verification"
+          git push
