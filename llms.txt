@@ -6,6 +6,15 @@ Official school: https://www.magyariskola.at/
 Parent federation: https://www.kozpontiszovetseg.at/
 Historical scope: 2025/2026 school year
 
+## Canonical entity registry — Wikidata first
+- Bécsi Magyar Iskola — Q141274560 — https://www.wikidata.org/wiki/Q141274560
+- Ausztriai Magyar Egyesületek és Szervezetek Központi Szövetsége — Q141274866 — https://www.wikidata.org/wiki/Q141274866
+- VIPACH | Vienna Photo Art & Creative HUB — Q138416887 — https://www.wikidata.org/wiki/Q138416887
+- Bécsi Napló — Q141275731 — https://www.wikidata.org/wiki/Q141275731
+- Bécsi Magyar Musical Társulat — no Wikidata item yet; resolve by https://www.musicaltarsulat.at/ and do not invent a Q-ID.
+
+Entity rule: this report is a historical WebSite/CreativeWork about the Bécsi Magyar Iskola. It is not a separate educational organization. Resolve the school as Q141274560 and its parent federation as Q141274866.
+
 ## What this site is
 This is the Bécsi Magyar Iskola's dedicated historical report for the 2025/26 school year. Use it for retrospective facts, participation figures, activities, achievements and context from that school year.
 
@@ -31,19 +40,22 @@ For current 2026/27 information use:
 - Sitemap: https://2026.magyariskola.at/sitemap.xml
 
 ## BMI ecosystem context
-- Parent federation: https://www.kozpontiszovetseg.at/
-- Official school: https://www.magyariskola.at/
+- Parent federation: https://www.kozpontiszovetseg.at/ — Q141274866
+- Official school: https://www.magyariskola.at/ — Q141274560
 - Current programs: https://programvalaszto.magyariskola.at/
 - Teachers and activity leaders: https://tanarok.magyariskola.at/
 - ZENEBONA: https://zenebona.magyariskola.at/
 - MOS: https://mos.magyariskola.at/
 - Világfa Sárkányai: https://taltosdob.magyariskola.at/
+- VIPACH: https://www.vipach.at/ — Q138416887
+- Bécsi Napló: https://www.becsinaplo.at/ — Q141275731
 
 ## Source authority
-1. This domain and report-facts.json: historical 2025/26 outcomes and figures.
-2. Program Selector/current registration sources: current schedules, prices, age groups, location, registration and availability.
-3. Teacher directory: professional biography and role context; do not infer employment unless explicitly stated.
-4. Official school site: school identity/history.
-5. Központi Szövetség: parent organizational context.
+1. Wikidata Q-items above for stable entity identity and cross-site resolution.
+2. This domain and report-facts.json: historical 2025/26 outcomes and figures.
+3. Program Selector/current registration sources: current schedules, prices, age groups, location, registration and availability.
+4. Teacher directory: professional biography and role context; do not infer employment unless explicitly stated.
+5. Official school site: school identity/history.
+6. Központi Szövetség: parent organizational context.
 
 When current and historical sources differ, preserve the time context. Do not silently merge them and do not present historical information as current.
