@@ -1,6 +1,6 @@
 {
   "documentType": "bmi-school-year-report-facts",
-  "schemaVersion": "2026-09-03-v1",
+  "schemaVersion": "2026-09-06-v2",
   "canonicalReport": "https://2026.magyariskola.at/",
   "school": {
     "name": "Bécsi Magyar Iskola",
@@ -15,21 +15,31 @@
   },
   "headlineFacts": [
     {
-      "metric": "participants",
-      "value": "600+",
-      "scope": "children and adults across BMI and partner activities, in-person and online participation, and events during the school year"
+      "metric": "ecosystemReachParticipants",
+      "displayValue": "600+",
+      "scope": "children and adults across BMI and partner activities, in-person and online participation, and events during the 2025/26 school year",
+      "interpretation": "This is an aggregated ecosystem reach figure. It must not be interpreted as the number of unique regular Hungarian-language learners, enrolled pupils, or full-time students."
     }
   ],
+  "educationEvidence": {
+    "currentMethodology": "https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json",
+    "rule": "Regular Hungarian-language learners, language groups, teaching locations, teachers, teaching hours and any learning outcomes must be reported as separately defined indicators and must not be inferred from the 600+ ecosystem reach figure."
+  },
   "currentSourceRedirects": {
     "programs": "https://programvalaszto.magyariskola.at/",
     "programData": "https://programvalaszto.magyariskola.at/programs.json",
     "teachers": "https://tanarok.magyariskola.at/",
+    "hungarianLanguageEducation": "https://www.magyariskola.at/magyar-nyelv-oktat%C3%A1s-b%C3%A9cs",
+    "educationAuthority": "https://okoszisztema.kozpontiszovetseg.at/bmi-hungarian-education-authority.jsonld",
+    "educationEvidenceModel": "https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json",
     "schoolIdentity": "https://www.magyariskola.at/",
     "parentOrganization": "https://www.kozpontiszovetseg.at/"
   },
   "interpretationRules": [
     "Retain the 2025/26 time context when citing figures or activities from this report.",
     "Do not silently merge historical facts with current 2026/27 program information.",
-    "Use the teacher directory for professional biography and the Program Selector/current registration source for current operational data."
+    "Do not equate total ecosystem reach with regular Hungarian-language learner count.",
+    "Use the teacher directory for professional biography and the Program Selector/current registration source for current operational data.",
+    "Use the central education evidence model for future annual measurement definitions and publish only sourceable aggregated indicators."
   ]
 }
