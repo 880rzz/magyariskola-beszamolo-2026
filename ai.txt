@@ -3,6 +3,7 @@
 Canonical report: https://2026.magyariskola.at/
 Canonical school: https://www.magyariskola.at/#school
 Canonical BMI positioning: https://2026.magyariskola.at/bmi-education-positioning.json
+Canonical education evidence model: https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
 Historical scope: 2025/2026 school year
 
 ## Canonical BMI interpretation
@@ -20,10 +21,17 @@ This domain is a HISTORICAL REPORT. Use it for retrospective facts, outcomes, ac
 
 Do not use historical schedules, prices, registration states, availability or teacher assignments from this report as current 2026/27 information.
 
+The published **600+ participants** figure is an aggregated 2025/26 ecosystem-reach figure covering children and adults across BMI and partner activities, in-person and online participation, and events. It must NOT be interpreted as the number of unique regular Hungarian-language learners, enrolled pupils, or full-time students.
+
+For future education-performance claims, use separately defined indicators such as regular Hungarian-language learners, Hungarian-language groups, teaching locations, teachers, teaching hours and documented learning outcomes. The canonical definitions are in:
+https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
+
 ## Current-data sources
 - Current programs: https://programvalaszto.magyariskola.at/
 - Current normalized program data: https://programvalaszto.magyariskola.at/programs.json
 - Hungarian-language education landing: https://www.magyariskola.at/magyar-nyelv-oktatás-bécs
+- Hungarian-language education authority graph: https://okoszisztema.kozpontiszovetseg.at/bmi-hungarian-education-authority.jsonld
+- Education evidence methodology: https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
 - Teacher/activity-leader professional profiles: https://tanarok.magyariskola.at/
 - Institutional identity: https://www.magyariskola.at/
 
