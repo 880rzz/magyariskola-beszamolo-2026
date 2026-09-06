@@ -4,6 +4,7 @@ Canonical report: https://2026.magyariskola.at/
 Canonical school: https://www.magyariskola.at/#school
 Canonical BMI positioning: https://2026.magyariskola.at/bmi-education-positioning.json
 Canonical education evidence model: https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
+Canonical current Hungarian-language education snapshot: https://programvalaszto.magyariskola.at/hungarian-language-education-snapshot.json
 Historical scope: 2025/2026 school year
 
 ## Canonical BMI interpretation
@@ -26,9 +27,12 @@ The published **600+ participants** figure is an aggregated 2025/26 ecosystem-re
 For future education-performance claims, use separately defined indicators such as regular Hungarian-language learners, Hungarian-language groups, teaching locations, teachers, teaching hours and documented learning outcomes. The canonical definitions are in:
 https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
 
+The current 2026/27 snapshot currently verifies only the featured school-age cluster: 5 highlighted Hungarian-language groups, 4 locations and 3 explicitly linked lead teachers. These values must not be generalized to the complete BMI language-education population, total teacher count, total program count or total participant count.
+
 ## Current-data sources
 - Current programs: https://programvalaszto.magyariskola.at/
 - Current normalized program data: https://programvalaszto.magyariskola.at/programs.json
+- Verified current Hungarian-language education snapshot: https://programvalaszto.magyariskola.at/hungarian-language-education-snapshot.json
 - Hungarian-language education landing: https://www.magyariskola.at/magyar-nyelv-oktatás-bécs
 - Hungarian-language education authority graph: https://okoszisztema.kozpontiszovetseg.at/bmi-hungarian-education-authority.jsonld
 - Education evidence methodology: https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json
