@@ -68,6 +68,8 @@ class Scan(HTMLParser):
         if tag in ("img","video","source"): self.files.extend(x[k] for k in ("src","poster") if k in x)
         if tag in ("a","link") and "href" in x: self.links.append(x["href"])
 p = Scan(); p.feed(body)
+assert p.links.count("https://www.magyariskola.at/donate") == 1
+assert '<a class="school-support" href="https://www.magyariskola.at/donate" rel="noreferrer"' in body
 assert p.h1 == 1 and len(p.ids) == len(set(p.ids))
 assert all(x for x in p.alts)
 for file in p.files + [x for x in p.links if not x.startswith(("https://","http://","#","mailto:","tel:"))]:

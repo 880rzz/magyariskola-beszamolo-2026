@@ -260,6 +260,12 @@
   .reveal{opacity:1;transform:none;}
   @media(max-width:480px){.hero{padding-top:35px;padding-bottom:70px}.report-list li{grid-template-columns:minmax(0,1fr);gap:3px}.report-method{padding:16px}.section-head{margin-bottom:24px}.year-details>summary span{margin-left:3px}.chart-card{padding:18px 14px}.stop .card{min-width:0}.chapter .bubble{min-width:0;overflow-wrap:break-word}.bars{gap:15px;padding:0}.bar{width:56px}.bar-label{font-size:.78rem}}
 
+  /* Discreet, optional access to the school's official support page. */
+  .school-support{position:fixed;z-index:20;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:calc(100vw - 24px);padding:10px 15px;border:1px solid #d5bd79;border-radius:999px;background:#174d3c;color:#fff;text-decoration:none;font-size:clamp(.78rem,2.4vw,.9rem);font-weight:700;line-height:1.25;box-shadow:0 3px 12px #163c3022;}
+  .school-support svg{width:17px;height:17px;color:#f0d58f;flex:none;}
+  .school-support:hover{background:#216348;}
+  .school-support:focus-visible{outline:3px solid #d5bd79;outline-offset:3px;}
+  footer{padding-bottom:calc(90px + env(safe-area-inset-bottom));}
 </style>
 
 <!-- ecosystem-authority-schema:start -->
@@ -946,6 +952,11 @@
   <p>2026-os éves beszámoló · 2025/26 történeti tanév · Schwedenplatz 2/9, 1010 Bécs</p>
   <p class="fnote">Ez a beszámoló az iskola honlapja (magyariskola.at), az ORF Magyarok, a Rólunk.at és a <a href="https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola">magyar Wikipédia</a> nyilvános anyagai alapján készült. A naptári éves kiegészítés adatlezárása 2026. december 30. A tanév végi film és történeti beszámoló eredeti időszakát elkülönítve megőriztük. A Bécsi Magyar Iskola 2027-ben ünnepli alapításának 40. évfordulóját.</p>
 </footer>
+
+<a class="school-support" href="https://www.magyariskola.at/donate" rel="noreferrer" aria-label="Támogassa az iskolát – önkéntes támogatás felnőtteknek">
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6c0 3.5-4.9 6.7-8.8 9.5-3.9-2.8-8.8-6-8.8-9.5A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.8 1.9Z"/></svg>
+  Támogassa az iskolát
+</a>
 
 <script>
   const obs = new IntersectionObserver((entries)=>{

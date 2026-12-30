@@ -24,6 +24,20 @@ with sync_playwright() as pw:
         assert p.locator(".year-details").first.locator("li").count() > 0, width
         p.locator(".year-details").first.locator("summary").click()
         assert p.locator(".year-details").first.get_attribute("open") is None, width
+        support = p.locator("a.school-support")
+        assert support.count() == 1 and support.is_visible(), width
+        assert support.get_attribute("href") == "https://www.magyariskola.at/donate", width
+        assert support.get_attribute("rel") == "noreferrer", width
+        rect = support.bounding_box()
+        assert rect["height"] >= 44 and rect["x"] >= 0 and rect["x"] + rect["width"] <= width, width
+        assert rect["y"] + rect["height"] <= 900 and width - (rect["x"] + rect["width"]) <= 20, width
+        support.focus()
+        assert support.evaluate("(el) => document.activeElement === el"), width
+        # Intercept the authorized destination in the test: navigation, not a payment.
+        p.route("https://www.magyariskola.at/donate", lambda route: route.fulfill(status=200, body="Official support destination"))
+        support.click()
+        assert p.url == "https://www.magyariskola.at/donate", width
+        p.go_back(wait_until="domcontentloaded")
         assert not errors, (width, errors)
         if width in (390,1440):
             p.evaluate("window.scrollTo(0,0)")
