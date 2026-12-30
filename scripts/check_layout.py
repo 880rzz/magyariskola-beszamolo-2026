@@ -1,0 +1,33 @@
+"""Responsive functional smoke test in standard Chromium (no external services)."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+url = (Path(__file__).resolve().parents[1] / "index.html").as_uri()
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(args=["--no-sandbox", "--disable-dev-shm-usage"])
+    for width in [320, 390, 768, 1024, 1440, 1920, 2560, 3840]:
+        p = browser.new_page(viewport={"width": width, "height": 900}, reduced_motion="reduce")
+        p.route("https://fonts.googleapis.com/**", lambda route: route.abort())
+        p.route("https://fonts.gstatic.com/**", lambda route: route.abort())
+        errors = []
+        p.on("pageerror", lambda exc: errors.append(str(exc)))
+        p.goto(url, wait_until="domcontentloaded")
+        p.locator(".jubilee-top").wait_for()
+        p.wait_for_function("document.querySelector('.hero-logo').complete && document.querySelector('.hero-logo').naturalWidth===512")
+        assert p.locator(".report-stat").count() == 4, width
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+        assert p.locator("a[href='#rendezvenyek-2026']").is_visible(), width
+        p.locator("a[href='#rendezvenyek-2026']").click()
+        assert p.evaluate("location.hash") == "#rendezvenyek-2026", width
+        p.locator(".year-details").first.locator("summary").click()
+        assert p.locator(".year-details").first.get_attribute("open") is not None, width
+        assert p.locator(".year-details").first.locator("li").count() > 0, width
+        p.locator(".year-details").first.locator("summary").click()
+        assert p.locator(".year-details").first.get_attribute("open") is None, width
+        assert not errors, (width, errors)
+        if width in (390,1440):
+            p.evaluate("window.scrollTo(0,0)")
+            p.screenshot(path=f"/tmp/bmi-report-{width}.png")
+        p.close()
+        print(f"{width}px: responsive navigation, logo, disclosure, no JS exception or document overflow")
+    browser.close()
