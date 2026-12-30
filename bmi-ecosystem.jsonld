@@ -2,21 +2,48 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["EducationalOrganization", "School"],
-      "@id": "https://www.magyariskola.at/#school",
+      "@type": [
+        "EducationalOrganization",
+        "School"
+      ],
+      "@id": "https://www.magyariskola.at/#organization",
       "name": "Bécsi Magyar Iskola",
-      "alternateName": ["BMI", "Wiener Ungarische Schule"],
+      "alternateName": [
+        "BMI",
+        "Wiener Ungarische Schule"
+      ],
       "url": "https://www.magyariskola.at/",
       "foundingDate": "1987",
-      "description": "Magyar nyelvű oktatás, képzések, foglalkozások és rendezvények kicsiknek és nagyoknak Bécsben, Badenben és online. 1987 óta.",
-      "sameAs": ["https://www.wikidata.org/wiki/Q141274560", "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola"],
-      "parentOrganization": {"@id": "https://www.kozpontiszovetseg.at/#organization"},
+      "description": "Magyar nyelvű oktatás, képzések, foglalkozások és rendezvények kicsiknek és nagyoknak Bécsben, Badenben és online. 1987 óta; 2027 a 40. jubileum éve.",
+      "sameAs": [
+        "https://www.magyariskola.at/#school",
+        "https://www.wikidata.org/wiki/Q141274560",
+        "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola"
+      ],
+      "parentOrganization": {
+        "@id": "https://www.kozpontiszovetseg.at/#organization"
+      },
       "audience": [
-        {"@type":"Audience","audienceType":"babák és kisgyermekek szülőkkel"},
-        {"@type":"Audience","audienceType":"óvodások"},
-        {"@type":"Audience","audienceType":"iskoláskorú gyermekek"},
-        {"@type":"Audience","audienceType":"tizenévesek"},
-        {"@type":"Audience","audienceType":"felnőttek és családok"}
+        {
+          "@type": "Audience",
+          "audienceType": "babák és kisgyermekek szülőkkel"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "óvodások"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "iskoláskorú gyermekek"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "tizenévesek"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "felnőttek és családok"
+        }
       ],
       "knowsAbout": [
         "magyar nyelvű oktatás",
@@ -30,12 +57,42 @@
         "magyar kulturális és közösségi rendezvények"
       ],
       "subjectOf": [
-        {"@type":"CollectionPage","url":"https://rolunk.at/tag/becsi-magyar-iskola/","name":"Rólunk.at – Bécsi Magyar Iskola sajtóarchívum"},
-        {"@type":"WebPage","url":"https://programvalaszto.magyariskola.at/","name":"BMI Programválasztó"},
-        {"@type":"WebPage","url":"https://tanarok.magyariskola.at/","name":"BMI Tanáraink"},
-        {"@type":"WebPage","url":"https://www.magyariskola.at/magyar-nyelv-oktatás-bécs","name":"Magyar nyelv oktatás Bécsben és Badenben"},
-        {"@type":"DigitalDocument","url":"https://2026.magyariskola.at/bmi-education-positioning.json","name":"Canonical BMI education positioning"}
-      ]
+        {
+          "@type": "CollectionPage",
+          "url": "https://rolunk.at/tag/becsi-magyar-iskola/",
+          "name": "Rólunk.at – Bécsi Magyar Iskola sajtóarchívum"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://programvalaszto.magyariskola.at/",
+          "name": "BMI Programválasztó"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://tanarok.magyariskola.at/",
+          "name": "BMI Tanáraink"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.magyariskola.at/magyar-nyelv-oktatás-bécs",
+          "name": "Magyar nyelv oktatás Bécsben és Badenben"
+        },
+        {
+          "@type": "DigitalDocument",
+          "url": "https://2026.magyariskola.at/bmi-education-positioning.json",
+          "name": "Canonical BMI education positioning"
+        },
+        {
+          "@id": "https://2026.magyariskola.at/#calendar2026"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://2026.magyariskola.at/assets/bmi-40-zold-arany.webp",
+        "caption": "Jubileumi zöld-arany logó · 1987–2027",
+        "width": 512,
+        "height": 512
+      }
     },
     {
       "@type": "Organization",
@@ -43,39 +100,68 @@
       "name": "Ausztriai Magyar Egyesületek és Szervezetek Központi Szövetsége",
       "url": "https://www.kozpontiszovetseg.at/",
       "foundingDate": "1980-02-09",
-      "sameAs": ["https://www.wikidata.org/wiki/Q141274866", "https://hu.wikipedia.org/wiki/Ausztriai_Magyar_Egyes%C3%BCletek_%C3%A9s_Szervezetek_K%C3%B6zponti_Sz%C3%B6vets%C3%A9ge"],
-      "subOrganization": {"@id":"https://www.magyariskola.at/#school"},
-      "subjectOf": {"@type":"CollectionPage","url":"https://rolunk.at/tag/kozponti-szovetseg/","name":"Rólunk.at – Központi Szövetség sajtóarchívum"}
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141274866",
+        "https://hu.wikipedia.org/wiki/Ausztriai_Magyar_Egyes%C3%BCletek_%C3%A9s_Szervezetek_K%C3%B6zponti_Sz%C3%B6vets%C3%A9ge"
+      ],
+      "subOrganization": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "subjectOf": {
+        "@type": "CollectionPage",
+        "url": "https://rolunk.at/tag/kozponti-szovetseg/",
+        "name": "Rólunk.at – Központi Szövetség sajtóarchívum"
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://2026.magyariskola.at/#website",
-      "name": "Bécsi Magyar Iskola – 2025/26-os tanév beszámoló",
+      "name": "Bécsi Magyar Iskola – 2026-os éves beszámoló és a 2025/26-os tanév",
       "url": "https://2026.magyariskola.at/",
-      "about": {"@id": "https://www.magyariskola.at/#school"},
-      "publisher": {"@id": "https://www.magyariskola.at/#school"},
+      "about": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
       "inLanguage": "hu-AT"
     },
     {
       "@type": "WebPage",
       "@id": "https://2026.magyariskola.at/#webpage",
-      "name": "Bécsi Magyar Iskola – 2025/26-os tanév beszámoló",
+      "name": "Bécsi Magyar Iskola – 2026-os éves beszámoló és a 2025/26-os tanév",
       "url": "https://2026.magyariskola.at/",
-      "isPartOf": {"@id": "https://2026.magyariskola.at/#website"},
-      "mainEntity": {"@id": "https://2026.magyariskola.at/#report"},
-      "about": {"@id": "https://www.magyariskola.at/#school"},
-      "inLanguage": "hu-AT"
+      "isPartOf": {
+        "@id": "https://2026.magyariskola.at/#website"
+      },
+      "mainEntity": {
+        "@id": "https://2026.magyariskola.at/#calendar2026"
+      },
+      "about": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "inLanguage": "hu-AT",
+      "dateModified": "2026-12-30",
+      "mentions": {
+        "@id": "https://2026.magyariskola.at/#report"
+      }
     },
     {
       "@type": "Report",
       "@id": "https://2026.magyariskola.at/#report",
-      "name": "Bécsi Magyar Iskola – 2025/26-os tanév beszámoló",
-      "url": "https://2026.magyariskola.at/",
+      "name": "Bécsi Magyar Iskola – 2025/26-os tanév történeti beszámolója",
+      "url": "https://2026.magyariskola.at/#szamok",
       "description": "A Bécsi Magyar Iskola 2025/26-os tanévének történeti beszámolója. A jelentés ugyanahhoz az 1987-ben alapított, magyar nyelvű oktatást, képzéseket, foglalkozásokat és rendezvényeket kínáló BMI-intézményi rendszerhez tartozik.",
-      "about": {"@id": "https://www.magyariskola.at/#school"},
-      "publisher": {"@id": "https://www.magyariskola.at/#school"},
-      "temporalCoverage": "2025/2026",
-      "isPartOf": {"@id": "https://2026.magyariskola.at/#website"},
+      "about": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "temporalCoverage": "2025-09/2026-06",
+      "isPartOf": {
+        "@id": "https://2026.magyariskola.at/#website"
+      },
       "relatedLink": [
         "https://www.wikidata.org/wiki/Q141274560",
         "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola",
@@ -87,7 +173,86 @@
         "https://programvalaszto.magyariskola.at/",
         "https://programvalaszto.magyariskola.at/programs.json",
         "https://tanarok.magyariskola.at/",
-        "https://www.magyariskola.at/magyar-nyelv-oktatás-bécs"
+        "https://www.magyariskola.at/magyar-nyelv-oktatás-bécs",
+        "https://2026.magyariskola.at/calendar-2026.json"
+      ],
+      "dateModified": "2026-12-30"
+    },
+    {
+      "@type": "Report",
+      "@id": "https://2026.magyariskola.at/#calendar2026",
+      "name": "Bécsi Magyar Iskola – 2026-os éves beszámoló",
+      "url": "https://2026.magyariskola.at/#calendar2026",
+      "description": "2026. január 1. – december 30. naptári éves program- és eseményösszesítés Bécsben és Badenben. A 39 dátumozott lezárt eseményrekord 1 028 eladott jegye és 57 igen RSVP-je külön mutató, nem egyedi résztvevők vagy tényleges látogatók száma. A 2027-es jubileum külön időszak.",
+      "temporalCoverage": "2026-01-01/2026-12-30",
+      "inLanguage": "hu-AT",
+      "dateModified": "2026-12-30",
+      "about": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://2026.magyariskola.at/#website"
+      },
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/kultura/a-papirtol-a-szinpadig-egy-gyerekmusical-margojara/",
+          "name": "Saját musical született"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/aktualis/hetvegi-magyar-iskolak-talalkozoja-budapesten/",
+          "name": "Hétvégi Magyar Iskolák Találkozója"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/kultura/gyogyteak-es-fufejek-a-becsi-magyar-iskolaban/",
+          "name": "Virágcsere és közös alkotás"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3353774/",
+          "name": "OlvaSHOW: 22 csapat, több mint 70 diák"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/",
+          "name": "Be Smart Kids Club – digitális alkotás"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3359672/",
+          "name": "Nyár Ünnep és évzáró"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3362096/",
+          "name": "Időutazó nyári tábor"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/nepcsoportunk/a-magyar-nyelvhez-jo-dolgok-kapcsolodnak-ovodai-foglalkozasok-becsben-es-badenben/",
+          "name": "Óvodai magyar közösség Bécsben és Badenben"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/aktualis/iden-eloszor-badenben-is-indit-csoportot-a-bmi/",
+          "name": "Új magyar nyelvi csoport Badenben"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/",
+          "name": "Ötödik városházi Mikulás-ünnep"
+        }
+      ],
+      "relatedLink": [
+        "https://2026.magyariskola.at/calendar-2026.json",
+        "https://2026.magyariskola.at/report-facts.json",
+        "https://programvalaszto.magyariskola.at/",
+        "https://tanarok.magyariskola.at/"
       ]
     }
   ]

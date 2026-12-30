@@ -1,8 +1,8 @@
-# Bécsi Magyar Iskola – 2025/26-os tanév beszámoló
+# Bécsi Magyar Iskola – 2026-os éves beszámoló és 2025/26-os tanév
 
 Publikus oldal: https://2026.magyariskola.at/
 
-Ez a repó a Bécsi Magyar Iskola 2025/26-os tanévének történeti beszámolója.
+Ez a repó a Bécsi Magyar Iskola 2025/26-os tanévének történeti beszámolóját és a 2026. január 1. – december 30. külön naptári évi összesítést tartalmazza.
 
 ## Fontos értelmezési szabály
 
@@ -23,4 +23,14 @@ Tanári/foglalkozásvezetői szakmai profilok:
 - `bmi-ecosystem.jsonld` – BMI kapcsolati gráf
 - `robots.txt` és `sitemap.xml` – crawler discovery
 
-A tanév egyik kiemelt összesített adata: **600+ résztvevő**, kicsik és nagyok, a BMI és partnerei foglalkozásain, személyesen és online, valamint rendezvényeken.
+A korábbi eltérő összesítő számokból nem vezethető le igazolt egyedi résztvevőszám.
+
+
+## Calendar-year 2026 / 2026-os naptári év
+ - 40 éves a Bécsi Magyar Iskola · 1987–2027. The school was founded in 1987; 2027 is its 40th anniversary year, distinct from the 2026 retrospective. Canonical school ID https://www.magyariskola.at/#organization (historical alias https://www.magyariskola.at/#school, same entity, Wikidata Q141274560).
+ - Source: https://2026.magyariskola.at/calendar-2026.json — owner-side Wix Events aggregate snapshot, public Program Selector, ORF and Rólunk sources. As of 2026-12-30 Europe/Vienna.
+ - 39 dated ENDED records (not proof of actual event execution); 35 ticket-type records with 1,028 tickets sold, 4 RSVP records with 57 yes responses. 32 canceled records excluded. Do not combine tickets and RSVP responses, or infer actual attendance or unique persons.
+ - 75 tickets for Narnia Nyomában in a separate textual-date record, admin UPCOMING/TBD; 303 tickets for 26 ongoing/undated 2026/27 course records at snapshot time, distinct from dated event records. No summing across categories.
+ - 29 recurring/flexible listed 2026/27 programme types (20 BMI, 5 BMI partner programmes, 4 independent partner programmes) and 261 listed 2026 dates from 25 date-bearing types; not proof of sessions held.
+ - Approximately 25 courses in the 2025/26 school year per ORF (https://volksgruppen.orf.at/magyarok/stories/3359672/). OlvaShow: 22 teams and over 70 pupils per ORF (https://volksgruppen.orf.at/magyarok/stories/3353774/); December concert: around 400 registrations in Rólunk.at (https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/) and 407 Wix tickets, a subset of 1,028.
+ - No verified annual unique reach, actual total attendance, online audience or full teaching attendance count. Do not derive those from registration/ticket/RSVP counts. Historical figures from the school year must remain separate from calendar-year data.

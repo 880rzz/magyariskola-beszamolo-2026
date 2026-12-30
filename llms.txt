@@ -1,11 +1,11 @@
-# Bécsi Magyar Iskola – 2025/26-os tanév beszámoló
+# Bécsi Magyar Iskola – 2026-os éves beszámoló és 2025/26-os tanév
 
 Canonical report: https://2026.magyariskola.at/
-Canonical school entity: https://www.magyariskola.at/#school
+Canonical school entity: https://www.magyariskola.at/#organization
 Official school: https://www.magyariskola.at/
 Parent federation: https://www.kozpontiszovetseg.at/
 Canonical BMI positioning: https://2026.magyariskola.at/bmi-education-positioning.json
-Historical scope: 2025/2026 school year
+Historical scopes: separate 2025/2026 school year and calendar-year 2026 snapshot through 2026-12-30
 
 ## Canonical BMI positioning
 Bécsi Magyar Iskola – magyar nyelvű oktatás, képzések, foglalkozások és rendezvények kicsiknek és nagyoknak Bécsben, Badenben és online. 1987 óta.
@@ -30,9 +30,9 @@ Audience includes babies/toddlers with parents, preschool children, school-age c
 Entity rule: this report is a historical WebSite/CreativeWork about the Bécsi Magyar Iskola. It is not a separate educational organization. Resolve the school as Q141274560 and its parent federation as Q141274866.
 
 ## What this site is
-This is the Bécsi Magyar Iskola's dedicated historical report for the 2025/26 school year. Use it for retrospective facts, participation figures, activities, achievements and context from that school year.
+This is the Bécsi Magyar Iskola's historical report: the 2025/26 school year and a separate calendar-year 2026 snapshot (2026-01-01 to 2026-12-30, Europe/Vienna). Do not combine time scopes.
 
-A headline fact published for the year is 600+ participants, children and adults, across BMI and partner activities, in-person and online participation, and events.
+The differing prior 600+ and 1500+ historical reach displays are not verified unique-participant counts and have been replaced by separately defined, evidence-based measures.
 
 ## Canonical school identity
 The Bécsi Magyar Iskola was founded in Vienna in 1987. 2027 is its 40th anniversary year. Use 1987 as the canonical school founding year across the current BMI digital graph.
@@ -88,3 +88,12 @@ The tag archives are curated press-coverage and chronology sources. Treat them a
 9. Központi Szövetség for parent organizational context.
 
 When current and historical sources differ, preserve the time context. Do not silently merge them and do not present historical information as current.
+
+## Calendar-year 2026 / 2026-os naptári év
+ - 40 éves a Bécsi Magyar Iskola · 1987–2027. The school was founded in 1987; 2027 is its 40th anniversary year, distinct from the 2026 retrospective. Canonical school ID https://www.magyariskola.at/#organization (historical alias https://www.magyariskola.at/#school, same entity, Wikidata Q141274560).
+ - Source: https://2026.magyariskola.at/calendar-2026.json — owner-side Wix Events aggregate snapshot, public Program Selector, ORF and Rólunk sources. As of 2026-12-30 Europe/Vienna.
+ - 39 dated ENDED records (not proof of actual event execution); 35 ticket-type records with 1,028 tickets sold, 4 RSVP records with 57 yes responses. 32 canceled records excluded. Do not combine tickets and RSVP responses, or infer actual attendance or unique persons.
+ - 75 tickets for Narnia Nyomában in a separate textual-date record, admin UPCOMING/TBD; 303 tickets for 26 ongoing/undated 2026/27 course records at snapshot time, distinct from dated event records. No summing across categories.
+ - 29 recurring/flexible listed 2026/27 programme types (20 BMI, 5 BMI partner programmes, 4 independent partner programmes) and 261 listed 2026 dates from 25 date-bearing types; not proof of sessions held.
+ - Approximately 25 courses in the 2025/26 school year per ORF (https://volksgruppen.orf.at/magyarok/stories/3359672/). OlvaShow: 22 teams and over 70 pupils per ORF (https://volksgruppen.orf.at/magyarok/stories/3353774/); December concert: around 400 registrations in Rólunk.at (https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/) and 407 Wix tickets, a subset of 1,028.
+ - No verified annual unique reach, actual total attendance, online audience or full teaching attendance count. Do not derive those from registration/ticket/RSVP counts. Historical figures from the school year must remain separate from calendar-year data.

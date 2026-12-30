@@ -1,12 +1,15 @@
 {
   "documentType": "bmi-school-year-report-facts",
-  "schemaVersion": "2026-09-06-v2",
+  "schemaVersion": "2026-12-30-v3",
   "canonicalReport": "https://2026.magyariskola.at/",
   "school": {
     "name": "Bécsi Magyar Iskola",
-    "id": "https://www.magyariskola.at/#school",
+    "id": "https://www.magyariskola.at/#organization",
     "url": "https://www.magyariskola.at/",
-    "foundingYear": 1987
+    "foundingYear": 1987,
+    "legacyId": "https://www.magyariskola.at/#school",
+    "jubileeYear": 2027,
+    "anniversaryYears": 40
   },
   "temporalScope": {
     "schoolYear": "2025/2026",
@@ -15,15 +18,16 @@
   },
   "headlineFacts": [
     {
-      "metric": "ecosystemReachParticipants",
-      "displayValue": "600+",
-      "scope": "children and adults across BMI and partner activities, in-person and online participation, and events during the 2025/26 school year",
-      "interpretation": "This is an aggregated ecosystem reach figure. It must not be interpreted as the number of unique regular Hungarian-language learners, enrolled pupils, or full-time students."
+      "metric": "courseCountApproximate",
+      "displayValue": "~25",
+      "scope": "2025/26-os tanév",
+      "source": "https://volksgruppen.orf.at/magyarok/stories/3359672/",
+      "interpretation": "ORF évzáró beszámoló szerint körülbelül 25 megszervezett kurzus; nem egyedi személyek."
     }
   ],
   "educationEvidence": {
     "currentMethodology": "https://okoszisztema.kozpontiszovetseg.at/bmi-education-evidence-model.json",
-    "rule": "Regular Hungarian-language learners, language groups, teaching locations, teachers, teaching hours and any learning outcomes must be reported as separately defined indicators and must not be inferred from the 600+ ecosystem reach figure."
+    "rule": "Regular Hungarian-language learners, groups, locations, teachers, teaching hours, outcomes, registered tickets/RSVPs, and unique attendance must remain distinct measures. Do not infer them from earlier reach claims."
   },
   "currentSourceRedirects": {
     "programs": "https://programvalaszto.magyariskola.at/",
@@ -38,8 +42,17 @@
   "interpretationRules": [
     "Retain the 2025/26 time context when citing figures or activities from this report.",
     "Do not silently merge historical facts with current 2026/27 program information.",
-    "Do not equate total ecosystem reach with regular Hungarian-language learner count.",
+    "Do not equate historical or calendar-year registration metrics with regular Hungarian-language learner count.",
     "Use the teacher directory for professional biography and the Program Selector/current registration source for current operational data.",
     "Use the central education evidence model for future annual measurement definitions and publish only sourceable aggregated indicators."
-  ]
+  ],
+  "archivedReachClaims": {
+    "previousValues": [
+      "600+",
+      "1500+"
+    ],
+    "status": "conflicting-historical-displays-not-verified",
+    "interpretation": "Eltérő korábbi nyilvános szöveges összesítések; egységes mérési és deduplikációs módszertan nélkül egyik sem használható ellenőrzött egyedi résztvevőszámnak."
+  },
+  "calendarYear2026Report": "https://2026.magyariskola.at/calendar-2026.json"
 }

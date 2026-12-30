@@ -1,0 +1,21 @@
+name: BMI report integrity
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate report, historical boundaries, assets and canonical entity
+        run: python3 scripts/validate_report.py
+      - name: Install browser test dependencies
+        run: |
+          python3 -m pip install --user playwright==1.56.0
+          python3 -m playwright install chromium --with-deps
+      - name: Responsive Chromium smoke test
+        run: python3 scripts/check_layout.py
