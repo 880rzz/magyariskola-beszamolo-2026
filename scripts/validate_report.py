@@ -113,3 +113,11 @@ assert 'https://orbita.magyariskola.at/#application' in {x.get('@id') for x in g
 assert "2027 · első jubileumi alkalmazásunk" in body
 assert "<script" not in (root/"assets/orbita-icon.svg").read_text()
 print("ORBITA: official local logo, accessible dialog, direct app destination, same entity ID and first jubilee app label.")
+expected_headlines = [("1000+", "résztvevő"), ("39", "esemény"), ("33", "féle foglalkozás"), ("27", "tanár")]
+assert [(x["value"], x["label"]) for x in editorial["headlineMetrics"]] == expected_headlines
+assert re.findall(r'<div class="report-stat"><strong>([^<]+)</strong><span>([^<]+)</span></div>', body) == expected_headlines
+assert len(editorial["programs"]) - sum(bool(x.get("relatedProgram")) for x in editorial["programs"]) == 33
+assert editorial["sourceRepos"]["BMITANAROK"] == "35f3f6df7db2ba6b5df79c9792da0d3bc043deb3"
+assert "jegyalapú becslés, nem egyedi létszám" in body
+assert "2026/27-es névsorra" in body
+print("Headline metrics: exact requested copy, 33 deduplicated documented types and ticket/directory interpretation preserved.")

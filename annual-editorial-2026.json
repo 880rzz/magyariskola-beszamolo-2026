@@ -6,24 +6,24 @@
   "lastReviewed": "2026-12-31",
   "headlineMetrics": [
     {
-      "value": "1 000+",
-      "label": "részvételi jegy",
-      "basis": "1028 értékesített jegy a dátumozott eseményekből, nem egyedi személyek."
+      "value": "1000+",
+      "label": "résztvevő",
+      "basis": "Közelítő, jegyalapú mutató a dátumozott események 1028 értékesített jegyéből. Nem igazolt tényleges jelenlét vagy egyedi résztvevőszám; RSVP nélkül."
     },
     {
       "value": "39",
-      "label": "dátumozott rendezvény",
+      "label": "esemény",
       "basis": "39 dátumozott lezárt eseményrekord; a további együttműködések és meghirdetett események külön."
     },
     {
-      "value": "5",
-      "label": "nyári tábor",
-      "basis": "5 dátumozott lezárt nyári táborrekord, külön 2 meghirdetett augusztusi tábor."
+      "value": "33",
+      "label": "féle foglalkozás",
+      "basis": "36 éves programbejegyzésből 3 explicit relatedProgram átfedés kizárva; 29 őszi és 4 különálló korábbi programtípus, a partnerprogramokat is beleértve."
     },
     {
-      "value": "29",
-      "label": "őszi foglalkozástípus",
-      "basis": "29 visszatérő/rugalmas 2026/27-es őszi programtípus; külön 7 történeti tavaszi téma, részben átfedéssel."
+      "value": "27",
+      "label": "tanár",
+      "basis": "27 egyedi szakmai profil a 2026/27-es tanári és foglalkozásvezetői névsorból; nem alkalmazotti létszám. Forrás: https://tanarok.magyariskola.at/teacher-knowledge.json, https://tanarok.magyariskola.at/teacher-catalog.jsonld (ellenőrizve 2026-12-31)."
     }
   ],
   "programs": [
@@ -1836,6 +1836,7 @@
   "sourceRepos": {
     "okoszisztema": "f0416ffd6b96e0ba8ef36cae71cab82e54389351",
     "BMIPROGRAM": "a7d9a243912de92ad9251ce7ebc41b08685140f0",
-    "annualBase": "bd8140a46e6656b1c777db415c30e050a8065476"
+    "annualBase": "bd8140a46e6656b1c777db415c30e050a8065476",
+    "BMITANAROK": "35f3f6df7db2ba6b5df79c9792da0d3bc043deb3"
   }
 }
