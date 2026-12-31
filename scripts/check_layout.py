@@ -12,6 +12,10 @@ with sync_playwright() as pw:
         p.route('https://**',lambda route:route.abort());errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url,wait_until='domcontentloaded')
         p.wait_for_function("document.querySelector('.hero-logo').naturalWidth===512")
         assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==35
+        assert p.locator('#ferris26 .cabin26').count()==16
+        assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='none'
+        assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationName')=='none'
+        assert p.locator('#motion26').is_hidden()
         links=p.locator('a.report-stat-link');assert links.count()==4
         assert links.evaluate_all('els=>els.map(e=>e.getAttribute("href"))')==['#rendezvenyek-2026','https://www.magyariskola.at/multbeli-esemenyek','https://programvalaszto.magyariskola.at/','https://tanarok.magyariskola.at/']
         assert p.locator('.stat-arrow26').count()==4
@@ -67,4 +71,28 @@ with sync_playwright() as pw:
         test.route('https://**',lambda route:route.abort());test.route(destination,lambda route:route.fulfill(status=200,body='Verified test destination'));test.goto(url,wait_until='domcontentloaded')
         test.locator(f'a.report-stat-link[href="{destination}"]').focus();test.keyboard.press('Enter');test.wait_for_url(destination,wait_until='load');assert test.url==destination;test.close()
     print('All three card destinations verified by real keyboard navigation to intercepted public URLs.')
-    p=browser.new_page(viewport={'width':1440,'height':900},reduced_motion='no-preference');p.goto(url,wait_until='domcontentloaded');motion=p.locator('#motion26');assert motion.is_visible();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='wheelCycle26';motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='paused';motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='running';p.close();browser.close();print('Vector movement pause/resume and reduced motion verified.')
+    p=browser.new_page(viewport={'width':1440,'height':900},reduced_motion='no-preference')
+    p.goto(url,wait_until='domcontentloaded');motion=p.locator('#motion26');assert motion.is_visible()
+    assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='wheelCycle26'
+    assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationName')=='cabinCycle26'
+    assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationDuration')=='32s'
+    matrix="el=>{const m=el.getCTM();return [m.a,m.b,m.c,m.d,m.e,m.f]}"
+    before=p.locator('.ride').evaluate(matrix);p.wait_for_timeout(650);after=p.locator('.ride').evaluate(matrix)
+    assert abs(before[1]-after[1])+abs(before[0]-after[0])>.02, 'Wheel must actually rotate over time'
+    assert before[4:]==after[4:], 'The hub must not drift'
+    motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='paused'
+    assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationPlayState')=='paused'
+    motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='running'
+    assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationPlayState')=='running'
+    seek="""t=>{const es=[document.querySelector('.ride'),...document.querySelectorAll('.cabin26')];for(const e of es){const a=e.getAnimations()[0];a.pause();a.currentTime=t}const m=e=>{const x=e.getCTM();return [x.a,x.b,x.c,x.d,x.e,x.f]};return {ride:m(es[0]),cabins:es.slice(1).map(m),support:m(document.querySelector('.ferris-support26'))}}"""
+    f0=p.evaluate(seek,0);f1=p.evaluate(seek,3100);f2=p.evaluate(seek,8000)
+    for frame in [f1,f2]:
+        assert frame['ride'][4:]==f0['ride'][4:]
+        assert frame['support']==f0['support']
+        assert len(frame['cabins'])==16
+        for i,c in enumerate(frame['cabins']):
+            assert abs(c[1])<1e-6 and abs(c[2])<1e-6, 'Cabin orientation stays upright'
+            assert c[0]>0 and c[3]>0
+            assert abs(c[4]-f0['cabins'][i][4])+abs(c[5]-f0['cabins'][i][5])>1, 'Cabin travels around hub'
+    assert f1['ride'][1]>0 and f2['ride'][1]>0,'Clockwise in SVG coordinates'
+    p.close();browser.close();print('Ferris wheel moves clockwise around stationary hub; 16 cabins remain upright, static support fixed, motion pause/resume and reduced motion verified.')
