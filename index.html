@@ -704,26 +704,152 @@
 }
 </script>
 <!-- ecosystem-authority-schema:end -->
+<style id="vienna26">
+:root{--sky:#fffaf0;--navy:#103f37;--report-green:#104b3d;--font-display:Georgia,'Times New Roman',serif;--font-body:'Trebuchet MS',Arial,sans-serif}
+body{background:#fffbf2}
+.cover26{background:linear-gradient(125deg,#fff9e9,#fffdf5 54%,#e0f3e8);padding:0 5vw}
+.mast26,.hero,.hero+.report-nav{max-width:1260px;margin:auto}
+.mast26,.jubilee-top,.report-quick-links{display:flex;align-items:center;gap:14px}
+.mast26{padding:16px 0;justify-content:space-between;border-bottom:1px solid #14453533}
+.jubilee-top{background:none;color:var(--navy);padding:0;text-align:left;line-height:1.35;font-size:16px}
+.jubilee-top span{display:block;color:#90601c;font-size:13px;letter-spacing:.14em}
+.hero-logo{width:76px}
+.report-quick-links{position:static;flex-direction:row;max-width:none}
+.report-quick-links a{box-shadow:none;border:0}
+.report-quick-links .orbita-launcher{background:transparent;color:var(--navy)}
+.orbita-launcher small{color:#705331}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;text-align:left;background:none;overflow:visible;padding:clamp(28px,4vw,70px) 0}
+.cover-copy{position:relative;z-index:2}
+.cover-label,.section-head .eyebrow,.annual-report .eyebrow{display:inline-flex;align-items:center;gap:14px;background:none;color:#985128;letter-spacing:.17em;font:700 12px/1.5 var(--font-body);padding:0;text-transform:uppercase}
+.cover-label:before,.section-head .eyebrow:before,.section-head .eyebrow:after{content:'';width:38px;height:2px;background:#d69131}
+.hero h1{font-size:clamp(58px,6.8vw,98px);line-height:.96;letter-spacing:-.055em;font-weight:normal;margin:22px 0 24px}
+.hero h1 .wavy{background:none;color:#c94228;font-style:italic;letter-spacing:-.06em;display:inline-block;position:relative}
+.wavy svg{position:absolute;width:110%;left:-4%;bottom:-10%}
+.hero p.sub{font-weight:400;font-size:clamp(16px,1.35vw,19px);color:#34554d;max-width:46ch;margin:0;line-height:1.62}
+.postcard svg{display:block;width:100%;overflow:visible}
+.hero+.report-nav{padding:12px 0 24px;gap:8px;justify-content:space-between}
+.report-nav a{background:transparent;flex:auto;text-align:center;border-radius:32px;border-color:#16493b45;font-size:14px;padding:12px 10px;transition:background .2s,color .2s}
+.report-nav a:first-child,.report-nav a:hover,.report-nav a:focus-visible{background:var(--navy);color:white}
+.report-nav a:first-child:after{content:' ↓';margin-left:7px}
+.cover26{border-bottom:1px solid #16493b29}
+.section-head h2{font-weight:normal;letter-spacing:-.035em;font-size:clamp(32px,4vw,54px);max-width:28ch;margin:auto;text-wrap:balance}
+.section-head p{font-weight:400}
+.report-stat{border:none;background:#dcefe4;border-radius:24px;padding:28px 20px}
+.report-stat:nth-child(2){background:#ffe5cf}.report-stat:nth-child(3){background:#ffedb9}.report-stat:nth-child(4){background:#dceeee}
+.report-stat strong{font-size:clamp(40px,5vw,68px);font-weight:400;letter-spacing:-.05em}
+.year-details{border-radius:18px;overflow:clip}
+.year-details>summary{padding:19px 22px}
+.year-details[open]>summary,.year-details>summary:hover{background:#e5f2e7}
+@media(max-width:850px){
+.hero{grid-template-columns:1fr;text-align:center;padding:32px 0 8px;gap:14px}
+.hero h1{font-size:clamp(46px,10.6vw,76px);margin:14px 0 20px}
+.hero p.sub{margin:auto;line-height:1.5}
+.postcard{width:min(96%,440px);margin:auto}
+.hero-logo{width:58px}.jubilee-top{font-size:14px;gap:8px}
+.report-quick-links{gap:4px}.mast26{gap:6px}
+.report-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.report-stat{padding:18px 12px}
+}
+@media(max-width:620px){
+.jubilee-top{font-size:12px;max-width:215px}.jubilee-top span{font-size:10px}
+.report-quick-links .school-support{font-size:0;gap:0;padding:12px;width:44px;justify-content:center}
+.report-quick-links .orbita-launcher{padding:4px}.orbita-launcher span{display:none}
+.mast26{padding:12px 0}.hero{padding-top:22px}.hero p.sub{font-size:15px}
+.report-nav a{font-size:13px;padding:11px 9px}.section-head .eyebrow{letter-spacing:.08em;gap:7px;font-size:11px}
+.section-head .eyebrow:before,.section-head .eyebrow:after{width:18px}
+}
+@media(prefers-reduced-motion:no-preference){
+.ride{animation:wheel26 4.9s ease-in-out}
+.tram26{animation:cross26 4.6s cubic-bezier(.22,.62,.25,1)}
+.breeze,.ripples26{animation:drift26 4.8s ease-out}
+.plane26{animation:flight26 3.8s ease-in-out;transform-origin:200px 50px}
+.wavy path{stroke-dasharray:1;animation:draw26 1s .35s ease-out backwards}
+.cover-copy,.year-details[open]>*:not(summary){animation:rise26 .6s ease-out}
+@supports(animation-timeline:view()){
+.report-stat,.annual-report>.year-details{animation:rise26 linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+}
+}
+@keyframes rise26{from{transform:translateY(16px);opacity:.4}}
+@keyframes draw26{from{stroke-dashoffset:1}}
+@keyframes wheel26{from{transform:rotate(-67.5deg)}}
+@keyframes cross26{from{transform:translateX(-430px)}}
+@keyframes drift26{from{transform:translateX(-35px)}}
+@keyframes flight26{0%{transform:translate(-175px,83px) rotate(17deg);opacity:0}40%{transform:translate(-54px,61px) rotate(6deg);opacity:1}75%{transform:translate(-14px,12px) rotate(-13deg)}}
+</style>
 </head>
 <body>
-<div class="jubilee-top">40 éves a Bécsi Magyar Iskola <span>· 1987–2027</span></div>
-
-<!-- ================= HERO ================= -->
+<div class="cover26">
+<div class="mast26">
+<div class="jubilee-top"><img class="hero-logo" src="assets/bmi-40-zold-arany.webp" alt="Bécsi Magyar Iskola jubileumi zöld-arany logója, 1987–2027" width="512" height="512" fetchpriority="high"><div>40 éves a Bécsi Magyar Iskola<span>1987–2027</span></div></div>
+<nav class="report-quick-links" aria-label="Jubileumi alkalmazás és támogatás">
+<a class="orbita-launcher" id="orbitaLauncher" href="https://orbita.magyariskola.at/" aria-label="ORBITA – a 2027-es jubileumi oktatási alkalmazás bemutatása" aria-haspopup="dialog" aria-controls="orbitaIntro">
+  <img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="36" height="36"><span>ORBITA<small>2027 · jubileum</small></span>
+</a>
+<a class="school-support" href="https://www.magyariskola.at/donate" rel="noreferrer" aria-label="Támogassa az iskolát – önkéntes támogatás felnőtteknek">
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6c0 3.5-4.9 6.7-8.8 9.5-3.9-2.8-8.8-6-8.8-9.5A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.8 1.9Z"/></svg>
+  Támogassa az iskolát
+</a>
+</nav>
+</div>
 <header class="hero">
-  <div class="sun" aria-hidden="true"></div>
-  <div class="cloud c1" aria-hidden="true"></div>
-  <div class="cloud c2" aria-hidden="true"></div>
-  <span class="bfly b1" aria-hidden="true">🦋</span>
-  <span class="bfly b2" aria-hidden="true">🦋</span>
-  <span class="bfly b3" aria-hidden="true">🦋</span>
-  <span class="bfly b4" aria-hidden="true">🦋</span>
-  <img class="hero-logo" src="assets/bmi-40-zold-arany.webp" alt="Bécsi Magyar Iskola jubileumi zöld-arany logója, 1987–2027" width="512" height="512" fetchpriority="high">
-  <div><span class="year-badge">2026 · ÉVES BESZÁMOLÓ</span></div>
-  <h1>Bécsi Magyar Iskola – <span class="wavy">2026</span></h1>
-  <p class="sub">2026-ban a magyar nyelv köré épültek a közös élményeink: óvodától a színpadig, a táboroktól a digitális alkotásig. Az év eseményei és történetei, a jubileum küszöbén.</p>
-  <nav class="report-nav" aria-label="Beszámoló tartalom"><a href="#calendar2026">Az év számokban</a><a href="#foglalkozasok-2026">Foglalkozások</a><a href="#taborok-2026">Táborok</a><a href="#rendezvenyek-2026">Események</a><a href="#sajto-2026">Sajtó</a><a href="#digitalis-2026">Projektek</a><a href="#jubileum">40 éves jubileum</a></nav>
-  <div class="scallop" aria-hidden="true"></div>
+<div class="cover-copy">
+<div class="cover-label">Éves beszámoló</div>
+<h1>Bécsi Magyar<br>Iskola <span class="wavy">2026<svg viewBox="0 0 200 18" aria-hidden="true"><path pathLength="1" d="M4 14Q80 -4 196 8" fill="none" stroke="#f4b538" stroke-linecap="round" stroke-width="6"/></svg></span></h1>
+<p class="sub">2026-ban a magyar nyelv köré épültek a közös élményeink: óvodától a színpadig, a táboroktól a digitális alkotásig. Az év eseményei és történetei, a jubileum küszöbén.</p>
+</div>
+<div class="postcard">
+<svg viewBox="0 0 640 520" aria-hidden="true" focusable="false">
+<defs>
+ <clipPath id="cityCut"><path d="M22 386C20 170 163 44 337 44S619 175 619 356Q619 500 329 500T22 386Z"/></clipPath>
+ <linearGradient id="sky26" x2="0" y2="1"><stop stop-color="#92d7d4"/><stop offset=".76" stop-color="#fff3cd"/></linearGradient>
+ <pattern id="windows26" width="17" height="23" patternUnits="userSpaceOnUse"><path fill="#285756" d="M4 17V9a4 4 0 018 0v8Z"/></pattern>
+ <pattern id="roof26" width="16" height="16" patternUnits="userSpaceOnUse"><path fill="#f3bf58" d="M0 0l8 8 8-8v6l-8 8-8-8Z"/></pattern>
+ <g id="house26"><path fill="currentColor" d="M0 0h72v94H0z"/><path fill="#c94735" d="M-4 0l13-23h54L76 0Z"/><path fill="#fff1ce" d="M48-16v-17h9v17"/><path fill="url(#windows26)" d="M3 5h66v78H3Z"/></g>
+ <g id="tree26"><path fill="currentColor" d="M0 0C-50 0-22-94 0-94S50 0 0 0"/><path stroke="#123f39" stroke-width="3" fill="none" d="M0 15v-82m0 48-15-17M0-35l12-14"/></g>
+ <g id="spoke26"><path d="M0 0V-87L33-80Z" stroke="#255558" stroke-width="1.5" fill="none"/><circle cy="-87" r="8" fill="#d8442b" stroke="#fff4cc" stroke-width="2"/></g>
+ <g id="coach26"><rect width="99" height="44" rx="8" fill="#e84428"/><path fill="#fff1ce" d="M0 6h99v22H0z"/><path fill="#163e42" d="M4 9h15v15H4zm19 0h15v15H23zm19 0h15v15H42zm19 0h15v15H61zm19 0h15v15H80z"/><path stroke="#fff1ce" stroke-width="2" d="M0 35h99"/><circle cx="15" cy="45" r="5"/><circle cx="84" cy="45" r="5"/></g>
+</defs>
+<g clip-path="url(#cityCut)">
+ <path fill="url(#sky26)" d="M0 0h640v520H0z"/>
+ <circle cx="281" cy="201" r="116" fill="#ffbf41"/>
+ <g fill="#fff9e8" class="breeze"><path d="M30 205q0-24 34-23a33 33 0 0166 0q37-2 37 23Z"/><path d="M405 149q0-16 29-16a25 25 0 0150-1q27 0 27 17Z"/></g>
+ <path fill="#6fb5a1" d="M0 240Q110 191 310 310Q480 190 640 239V420H0"/>
+ <path fill="#32857b" d="M0 330Q180 220 362 328Q540 320 640 259V440H0"/>
+ <g transform="translate(462 263)">
+ <g class="ride"><circle r="87" fill="none" stroke="#18484a" stroke-width="5"/><circle r="72" fill="none" stroke="#18484a" stroke-width="2"/>
+ <use href="#spoke26" transform="rotate(0.0)"/><use href="#spoke26" transform="rotate(22.5)"/><use href="#spoke26" transform="rotate(45.0)"/><use href="#spoke26" transform="rotate(67.5)"/><use href="#spoke26" transform="rotate(90.0)"/><use href="#spoke26" transform="rotate(112.5)"/><use href="#spoke26" transform="rotate(135.0)"/><use href="#spoke26" transform="rotate(157.5)"/><use href="#spoke26" transform="rotate(180.0)"/><use href="#spoke26" transform="rotate(202.5)"/><use href="#spoke26" transform="rotate(225.0)"/><use href="#spoke26" transform="rotate(247.5)"/><use href="#spoke26" transform="rotate(270.0)"/><use href="#spoke26" transform="rotate(292.5)"/><use href="#spoke26" transform="rotate(315.0)"/><use href="#spoke26" transform="rotate(337.5)"/>
+ </g>
+ <path d="M-48 114 0 0l48 114" fill="none" stroke="#18484a" stroke-width="9"/><circle r="11" fill="#c94530"/>
+ </g>
+ <use href="#house26" x="48" y="302" color="#fdb364"/><use href="#house26" x="121" y="271" color="#fff4d4"/>
+ <path fill="#fff4d4" d="M173 370V249h150v121Z"/><path fill="#134d52" d="M155 255l43-73h109l30 73Z"/><path fill="url(#roof26)" d="M155 255l43-73h109l30 73Z"/>
+ <path fill="url(#windows26)" d="M180 268h113v88H180Z"/>
+ <path fill="#fff4d4" d="M267 353V193l11-19 18-99 17 99 12 19v160Z"/>
+ <path fill="#174c49" d="M263 197l12-42 5 10 16-107 16 107 5-10 12 42-33-29Z"/>
+ <path stroke="#174c49" stroke-width="3" d="M296 78V31m-9 12h18"/>
+ <path fill="#196261" d="M278 248v-31l6-14 6 14v31Zm23 0v-31l6-14 6 14v31Z"/>
+ <circle cx="296" cy="273" r="16" fill="#194747"/><circle cx="296" cy="273" r="12" fill="#ffcf63"/><path d="M296 264v9h7" fill="none" stroke="#194747" stroke-width="3"/>
+ <use href="#house26" x="326" y="302" color="#f9aa82"/><use href="#house26" x="397" y="324" color="#ffce72"/><use href="#house26" x="504" y="307" color="#fff2cb"/>
+ <use href="#tree26" x="138" y="370" color="#ec773d"/><use href="#tree26" x="538" y="370" color="#e5933b"/>
+ <path fill="#48aca7" d="M0 390h640v130H0Z"/>
+ <path fill="#124b49" d="M0 390h640v78h-36a75 42 0 00-150 0h-54a84 48 0 00-168 0h-48a75 42 0 00-150 0H0Z"/>
+ <path stroke="#fff4ce" stroke-width="5" d="M0 401h640"/>
+ <path stroke="#205054" stroke-width="2" d="M0 320h640"/>
+ <g class="tram26"><path d="M285 341l-17-12 21-9 19 9-17 12" fill="none" stroke="#173b39" stroke-width="3"/><use href="#coach26" x="210" y="340"/><use href="#coach26" x="311" y="340"/></g>
+ <g class="ripples26" stroke="#d1f6da" stroke-width="4" stroke-linecap="round"><path d="M130 462h65m20 11h81m-30-14h68m24 13h78m-123 15h38m100-31h54"/></g>
+</g>
+<use href="#tree26" transform="translate(70 393) scale(1.55)" color="#1a7254"/><use href="#tree26" x="31" y="409" color="#a9bf51"/>
+<use href="#tree26" transform="translate(578 393) scale(1.32)" color="#176b52"/><use href="#tree26" x="608" y="414" color="#91b547"/>
+<path d="M3 430q62-36 154 12Q20 444 3 430M493 435q92-43 147-10-47 15-147 10" fill="#11483f"/>
+<path d="M-5 136C135 146 99 9 44 72S170 142 217 50" fill="none" stroke="#185747" stroke-width="2" stroke-dasharray="6 7"/>
+<g class="plane26"><path fill="#e5492e" d="M157 39l89-22-45 67-8-32Z"/><path fill="#a92b21" d="M193 52l53-35-65 47Z"/><path fill="#ff9975" d="M181 64l4-16 61-31Z"/></g>
+<path d="M360 105q11-5 18 5 4-13 17-11m125 45q11-5 18 5 4-13 17-11" stroke="#113f3d" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
+</div>
+
 </header>
+<nav class="report-nav" aria-label="Beszámoló tartalom"><a href="#calendar2026">Az év számokban</a><a href="#foglalkozasok-2026">Foglalkozások</a><a href="#taborok-2026">Táborok</a><a href="#rendezvenyek-2026">Események</a><a href="#sajto-2026">Sajtó</a><a href="#digitalis-2026">Projektek</a><a href="#jubileum">40 éves jubileum</a></nav>
+</div>
 
 <main class="wrap">
 
@@ -1289,15 +1415,7 @@
   <p class="fnote">2026 · Bécs, Baden és a magyar diaszpóra</p>
 </footer>
 
-<nav class="report-quick-links" aria-label="Jubileumi alkalmazás és támogatás">
-<a class="orbita-launcher" id="orbitaLauncher" href="https://orbita.magyariskola.at/" aria-label="ORBITA – a 2027-es jubileumi oktatási alkalmazás bemutatása" aria-haspopup="dialog" aria-controls="orbitaIntro">
-  <img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="36" height="36"><span>ORBITA<small>2027 · jubileum</small></span>
-</a>
-<a class="school-support" href="https://www.magyariskola.at/donate" rel="noreferrer" aria-label="Támogassa az iskolát – önkéntes támogatás felnőtteknek">
-  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6c0 3.5-4.9 6.7-8.8 9.5-3.9-2.8-8.8-6-8.8-9.5A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.8 1.9Z"/></svg>
-  Támogassa az iskolát
-</a>
-</nav>
+
 <dialog class="orbita-modal" id="orbitaIntro" aria-labelledby="orbitaIntroTitle" aria-describedby="orbitaIntroText">
   <button class="orbita-close" type="button" aria-label="Bemutató bezárása" id="orbitaIntroClose">×</button>
   <div class="orbita-modal-head"><img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="58" height="58"><div><span class="eyebrow">2027 · első jubileumi alkalmazásunk</span><h2 id="orbitaIntroTitle">ORBITA</h2></div></div>
