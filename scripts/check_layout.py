@@ -13,8 +13,9 @@ with sync_playwright() as pw:
         p.wait_for_function("document.querySelector('.hero-logo').naturalWidth===512")
         assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==35
         links=p.locator('a.report-stat-link');assert links.count()==4
-        assert links.evaluate_all('els=>els.map(e=>e.getAttribute("href"))')==['#resztvevo-2026','https://www.magyariskola.at/multbeli-esemenyek','https://programvalaszto.magyariskola.at/','https://tanarok.magyariskola.at/']
+        assert links.evaluate_all('els=>els.map(e=>e.getAttribute("href"))')==['#rendezvenyek-2026','https://www.magyariskola.at/multbeli-esemenyek','https://programvalaszto.magyariskola.at/','https://tanarok.magyariskola.at/']
         assert p.locator('.stat-arrow26').count()==4
+        assert p.locator('details.report-method').count()==0
         # All marked short titles fit their single line, including 320px and landscape, without clipping.
         for selector in ['.jubilee-name26','footer .fbrand','.jubilee-wiki','.stat-label26','.report-nav a','.bottom26 a','.bottom26 button']:
             for label in p.locator(selector).all():
@@ -24,8 +25,8 @@ with sync_playwright() as pw:
         for card in links.all():
             assert card.bounding_box()['height']>=44 and card.bounding_box()['width']>=44
             card.focus();assert card.evaluate('el=>el===document.activeElement')
-        p.locator('a.report-stat-link[href="#resztvevo-2026"] .stat-arrow26').click();p.wait_for_function("document.querySelector('#resztvevo-2026').open");assert p.evaluate('location.hash')=='#resztvevo-2026'
-        p.locator('#resztvevo-2026 > summary').click();p.evaluate('window.scrollTo(0,0)')
+        p.locator('a.report-stat-link[href="#rendezvenyek-2026"] .stat-arrow26').click();p.wait_for_function("document.querySelector('#fold-rendezvenyek-2026').open");assert p.evaluate('location.hash')=='#rendezvenyek-2026'
+        p.locator('#fold-rendezvenyek-2026 > summary').click();p.evaluate('window.scrollTo(0,0)')
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
         mast=p.locator('.mast-shell26');bar=p.locator('.bottom26');hb=mast.bounding_box();fb=bar.bounding_box()
         assert mast.evaluate("el=>getComputedStyle(el).position==='fixed'") and bar.evaluate("el=>getComputedStyle(el).position==='fixed'")
