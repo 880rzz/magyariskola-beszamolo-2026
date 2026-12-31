@@ -20,6 +20,7 @@
 <meta property="og:locale" content="hu_AT">
 <meta name="robots" content="index,follow">
 <link rel="alternate" type="application/json" title="2026-os naptári év adatai" href="calendar-2026.json">
+<!-- ecosystem-authority-schema:start -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -206,7 +207,7 @@
       "@id": "https://2026.magyariskola.at/#calendar2026",
       "name": "Bécsi Magyar Iskola – 2026-os éves beszámoló",
       "url": "https://2026.magyariskola.at/#calendar2026",
-      "description": "A Bécsi Magyar Iskola 2026-os éves beszámolója: 1 028 eladott jegy, 39 nyilvántartott rendezvény, 5 nyári tábor és 29 őszi foglalkozástípus; időrendi sajtóarchívum és 2027-es 40. jubileum.",
+      "description": "A Bécsi Magyar Iskola 2026-os éves beszámolója: több mint ezer részvételi jegy, 39 dátumozott rendezvény, 5 nyári tábor és 29 őszi foglalkozástípus; időrendi sajtóarchívum és 2027-es 40. jubileum.",
       "temporalCoverage": "2026-01-01/2026-12-30",
       "inLanguage": "hu-AT",
       "dateModified": "2026-12-31",
@@ -436,7 +437,8 @@
     }
   ]
 }
-</script><style id="vienna26">
+</script>
+<!-- ecosystem-authority-schema:end --><style id="vienna26">
 :root{--ink:#15171d;--blue:#0063c6;--muted:#555c68;--line:#dfe3e9;--wash:#f5f6f8;--top:calc(68px + env(safe-area-inset-top));--bottom:calc(65px + env(safe-area-inset-bottom));--gut:clamp(18px,5vw,70px)}
 *{box-sizing:border-box}
 html{scroll-padding-block:calc(var(--top) + 18px) calc(var(--bottom) + 16px);background:white}
@@ -462,7 +464,7 @@ button{padding:0}
 #menuButton,.dismiss,#motion{background:#edf0f4;border-radius:30px;font-weight:600;min-height:44px;font-size:15px;padding:0 16px}
 #menuButton .icon{width:21px}
 footer{bottom:0;border-top:1px solid #15171d18;height:var(--bottom);padding-bottom:env(safe-area-inset-bottom)}
-footer nav{display:grid;grid-template-columns:repeat(4,1fr);height:100%;margin:auto;max-width:640px}
+footer nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:100%;margin:auto;max-width:900px}footer #orbitaLauncher{color:#0063c6}footer #orbitaLauncher img{object-fit:contain;flex:none}footer a,footer button{min-width:0;white-space:nowrap}footer .school-support{color:#246448} @media(min-width:1000px){footer nav{max-width:none;grid-template-columns:repeat(4,minmax(100px,160px)) minmax(100px,1fr) 108px}footer .school-support{justify-self:end;width:108px}}
 footer a,footer button{display:flex;align-items:center;justify-content:center;gap:4px;flex-direction:column;color:#49505a;font-size:12px;line-height:1.2;font-weight:550}
 footer :is(a,button):hover,footer [aria-current]{color:var(--blue);text-decoration:none}
 .hero{background:linear-gradient(112deg,#f6f8fc 0%,#f2f7ff 58%,#e6f4f8 100%);padding:clamp(30px,4vw,70px) var(--gut);overflow:hidden}
@@ -597,16 +599,16 @@ dialog{padding:16px}#chapters a{font-size:15px;gap:7px;padding:7px}
 .numbers a:nth-child(odd){border:none;padding-left:0}
 .numbers a:nth-child(even){border-left:1px solid var(--line);padding-left:17px}
 }
-@media(max-width:360px){#chapters .icon{display:none}.brand{font-size:14px}}
+@media(max-width:360px){#chapters .icon{display:none}.brand{font-size:13px}.brand img{width:34px;height:34px}footer a,footer button{font-size:10px}footer .icon{width:21px;height:21px}}
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}#motion{display:none}}
 @media print{body{padding:0}.mast,footer,#motion,.primary,.skip{display:none}.hero{padding:0}.chapter{break-inside:auto}details{break-inside:avoid}}
 @media(min-width:761px) and (max-width:930px){h1{font-size:7.45vw}}
 @media(max-width:420px){#chapters a{font-size:14px;letter-spacing:-.03em;gap:4px;padding:5px 2px}#chapters .icon{width:18px}}
-@media(max-height:500px){:root{--top:52px;--bottom:48px}.brand img{width:36px;height:36px}footer a,footer button{flex-direction:row}footer .icon{width:18px}}
+@media(max-height:500px){:root{--top:52px;--bottom:48px}.brand img{width:36px;height:36px}footer a,footer button{gap:2px}footer .icon,footer #orbitaLauncher img{width:18px;height:18px}}
 </style></head><body id="top">
 <a class="skip" href="#main">Ugrás a tartalomra</a>
 <header class="mast"><div class="barline">
-<a class="brand" href="#top"><img src="assets/bmi-40-zold-arany.webp" alt="" width="44" height="44"><span>Bécsi Magyar Iskola<small>1987–2027 · 40 év</small></span></a>
+<a class="brand" href="#top"><img src="assets/bmi-40-zold-arany.webp" alt="Bécsi Magyar Iskola jubileumi logója" width="44" height="44"><span>40 éves a Bécsi Magyar Iskola<small>1987–2027</small></span></a>
 <button id="menuButton" aria-haspopup="dialog" aria-controls="contents" aria-expanded="false">Menü <svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 <dialog id="contents" aria-labelledby="menuTitle">
@@ -1118,8 +1120,8 @@ dialog{padding:16px}#chapters a{font-size:15px;gap:7px;padding:7px}
 </details><!-- ================= COMMUNITY ================= -->
 <details id="kozosseg"><summary>Nem csak iskola – egy nagy család 🤗</summary></details><!-- ================= JUBILEE ================= -->
 </details></section><section class="chapter" id="jubileum"><h2>40 év magyarul Bécsben</h2><p id="jubileeBox">1987-ben indultunk. 2027-ben négy évtized közös tanulását ünnepeljük. A jubileumra a Be Smart Kids Clubbal elkészítettük az ORBITA alkalmazást. Magyarul járhatjátok be vele a Naprendszert.</p>
-<div class="actions"><a id="orbitaLauncher" class="primary" aria-haspopup="dialog" href="https://orbita.magyariskola.at/"><img src="assets/orbita-icon.svg" width="26" height="26" alt=""> ORBITA</a>
-<a href="https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola">Iskolánk története ↗</a></div></section><div class="school"><a href="https://www.magyariskola.at/">Bécsi Magyar Iskola · Wiener Ungarische Schule</a><p>Schwedenplatz 2/9, 1010 Bécs</p><a href="https://www.magyariskola.at/donate" rel="noreferrer">Az iskola támogatása ↗</a></div></div></main><footer><nav aria-label="Gyorsmenü"><a href="#top"><svg class="icon home" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v9H15v-6H9v6H3Z"/></svg>Kezdőlap</a><a href="#foglalkozasok-2026"><svg class="icon book" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Programok</a><a href="#video"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM10 8l6 4-6 4Z"/></svg>Film</a><button id="find" aria-haspopup="dialog" aria-controls="contents"><svg class="icon search" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>Keresés</button></nav></footer><dialog class="orbita-modal" id="orbitaIntro" aria-labelledby="orbitaIntroTitle" aria-describedby="orbitaIntroText">
+<div class="actions"><a class="primary" href="https://orbita.magyariskola.at/">ORBITA megnyitása</a>
+<a href="https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola">Iskolánk története ↗</a></div></section><div class="school"><a href="https://www.magyariskola.at/">Bécsi Magyar Iskola · Wiener Ungarische Schule</a><p>Schwedenplatz 2/9, 1010 Bécs</p></div></div></main><footer><nav aria-label="Gyorsmenü"><a href="#top"><svg class="icon home" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v9H15v-6H9v6H3Z"/></svg>Kezdőlap</a><a href="#foglalkozasok-2026"><svg class="icon book" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Programok</a><a href="#video"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM10 8l6 4-6 4Z"/></svg>Film</a><button id="find" aria-haspopup="dialog" aria-controls="contents"><svg class="icon search" aria-hidden="true" viewBox="0 0 24 24"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>Keresés</button><a class="school-support" href="https://www.magyariskola.at/donate" rel="noreferrer" aria-label="Az iskola önkéntes támogatása felnőtteknek"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 8.6c0 3.5-4.9 6.7-8.8 9.5-3.9-2.8-8.8-6-8.8-9.5A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.8 1.9Z"/></svg>Támogatás</a><a id="orbitaLauncher" href="https://orbita.magyariskola.at/" aria-label="ORBITA – jubileumi alkalmazás bemutatása" aria-haspopup="dialog" aria-controls="orbitaIntro"><img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="26" height="26">ORBITA</a></nav></footer><dialog class="orbita-modal" id="orbitaIntro" aria-labelledby="orbitaIntroTitle" aria-describedby="orbitaIntroText">
   <button class="orbita-close" type="button" aria-label="Bemutató bezárása" id="orbitaIntroClose">×</button>
   <div class="orbita-modal-head"><img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="58" height="58"><div><span class="eyebrow">2027 · első jubileumi alkalmazásunk</span><h2 id="orbitaIntroTitle">ORBITA</h2></div></div>
   <p id="orbitaIntroText">Fedezd fel a Naprendszert! A Bécsi Magyar Iskola Be Smart Kids Club csapatának magyar nyelvű, ingyenes oktatási alkalmazásában 3D-ben járhatod be a világűrt, megismerheted a bolygókat, a holdakat és az űrkutatás történetét. Anna hangja segít eligazodni.</p>
@@ -1134,11 +1136,12 @@ const $=id=>document.getElementById(id);
 const menu=$('contents'),open=$('menuButton'),field=$('query'),results=$('results'),hits=$('hits');
 const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 const index=[];
-document.querySelectorAll('main .chapter, .feature, .report-list li[id], .press-entry, #tanev-archivum details').forEach(el=>{
+document.querySelectorAll('main .chapter, .feature[id], .report-list li[id], .press-entry[id], #tanev-archivum details[id]').forEach(el=>{
  const chapter=el.closest('.chapter');
  const headline=el.querySelector('summary span, h2, strong, h3, summary');
  if(!headline)return;
  const title=el.matches('.feature')?el.querySelector('summary span').firstChild.textContent:el.matches('.press-entry')?el.querySelector('h3').textContent:headline.textContent;
+ if(!el.id||!chapter)return;
  const date=el.querySelector(':scope > time')?.textContent||'';
  index.push({id:el.id,title:title.trim(),group:[chapter.querySelector('h2').textContent,date].filter(Boolean).join(' · '),text:normalize(el===chapter?title:Array.from(el.children).map(c=>c.textContent).join(' '))});
 });
@@ -1157,7 +1160,9 @@ function search(){
  }
 }
 field.addEventListener('input',search);
+field.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();menu.close()}});
 function show(focus){
+ if(typeof menu.showModal!=='function'){location.hash='calendar2026';return}
  field.value='';search();menu.showModal();menu.scrollTop=0;open.setAttribute('aria-expanded','true');
  (focus?field:menu.querySelector('button')).focus();
 }
@@ -1193,7 +1198,7 @@ button.onclick=()=>{
  button.setAttribute('aria-label',stop?'Animáció indítása':'Animáció szüneteltetése');
 };
 if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>scene.classList.toggle('away',!entry.isIntersecting)).observe(scene);
-const shortcuts=document.querySelectorAll('footer a');
+const shortcuts=document.querySelectorAll('footer a[href^="#"]');
 function update(){
  const active=Array.from(shortcuts).filter(a=>$(a.hash.slice(1)).getBoundingClientRect().top<=innerHeight*.32).pop();
  shortcuts.forEach(a=>a===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));

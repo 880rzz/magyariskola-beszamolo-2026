@@ -105,7 +105,7 @@ assert all(("program-"+i in p.ids or "event-"+i in p.ids) for x in press for i i
 assert all(x["source"] in p.links for x in editorial["programs"]+editorial["events"])
 assert editorial["schoolWiki"] in p.links
 assert "https://2026.magyariskola.at/annual-editorial-2026.json" in locs
-assert "RSVP" not in body.split('<section id="calendar2026"')[1].split('</section>')[0]
+assert "RSVP" not in re.search(r'<section[^>]*id="calendar2026"[^>]*>(.*?)</section>', body, re.S).group(1)
 print("Editorial archive: 35 dated articles, 36 programme entries, 48 timeline entries; all linked and verified.")
 assert "orbitaLauncher" in p.ids and "orbitaAppLink" in p.ids and "orbitaIntro" in p.ids
 assert 'assets/orbita-icon.svg' in p.files and p.links.count('https://orbita.magyariskola.at/') >= 3
