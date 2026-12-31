@@ -781,6 +781,21 @@ body{background:#fffbf2}
 @keyframes drift26{from{transform:translateX(-35px)}}
 @keyframes flight26{0%{transform:translate(-175px,83px) rotate(17deg);opacity:0}40%{transform:translate(-54px,61px) rotate(6deg);opacity:1}75%{transform:translate(-14px,12px) rotate(-13deg)}}
 </style>
+<style>
+#calendar2026 .report-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+#calendar2026 .report-stat:nth-child(5){background:#f4e7db}
+#calendar2026 .report-stat:nth-child(6){background:#e8edd1}
+#calendar2026 a.report-stat{text-decoration:none}
+#calendar2026 a.report-stat span{text-decoration:underline;text-underline-offset:4px}
+#calendar2026 a.report-stat:focus-visible,#calendar2026 a.report-stat:hover{outline:2px solid #174d3c;outline-offset:3px}
+#calendar2026 .finder-story{margin:24px 0;padding:clamp(18px,4vw,36px);background:#e6f3ea;border-radius:22px;scroll-margin-top:20px}
+.finder-story h4{font:normal clamp(26px,3vw,36px)/1.16 var(--font-display);color:var(--navy);text-wrap:balance}
+.finder-story p{max-width:76ch;margin-top:14px}
+.finder-story a,.team26 a{color:#104b3d;font-weight:700;text-underline-offset:3px}
+.finder-story nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px}
+.finder-story nav a{padding:9px 0}
+@media(max-width:700px){#calendar2026 .report-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#calendar2026 .report-stat span{overflow-wrap:anywhere;hyphens:auto}}
+</style>
 </head>
 <body>
 <div class="cover26">
@@ -866,8 +881,11 @@ body{background:#fffbf2}
 <div class="report-stat"><strong>39</strong><span>dátumozott rendezvény</span></div>
 <div class="report-stat"><strong>5</strong><span>nyári tábor</span></div>
 <div class="report-stat"><strong>29</strong><span>őszi foglalkozástípus</span></div>
+<a class="report-stat" href="https://tanarok.magyariskola.at/"><strong>27</strong><span>tanár és foglalkozásvezető a 2026/27-es tanévben</span></a>
+<a class="report-stat" href="#programvalaszto-2026"><strong>3</strong><span>bécsi magyar intézmény egy közös keresőben</span></a>
 </div>
 <p class="report-intro">Több mint ezer programélményre váltottatok jegyet. Köszönjük, hogy ennyiszer velünk töltöttétek az időt! A tavaszi tanévben körülbelül 25 kurzusunk volt; ősszel tovább bővült a foglalkozások és a közös alkotás kínálata.</p>
+<p class="report-intro team26" id="tanaraink-2026">A 2026/27-es tanévben 27 tanárunk és foglalkozásvezetőnk mutatkozott be a <a href="https://tanarok.magyariskola.at/">Tanáraink oldalon</a>. A bemutatkozásokból azt is megtudhatjátok, ki hogyan tanít, és milyen foglalkozásokon találkozhattok vele. <a href="https://github.com/880rzz/BMITANAROK">A tanári névsor GitHub-tárolója</a></p>
 <h3 id="foglalkozasok-2026" class="report-subhead">Foglalkozásaink egész évben</h3>
 <p class="report-intro">A 29 őszi programtípust és a korábbi tanév további, dokumentált foglalkozásait együtt, témakörök szerint gyűjtöttük össze. A kapcsolódó partnerprogramokat külön jelöljük.</p>
 <details class="year-details"><summary>Magyar nyelv és közösség <span>10 bejegyzés</span></summary><ul class="report-list programme-list">
@@ -1036,10 +1054,17 @@ body{background:#fffbf2}
 <article class="press-entry"><time datetime="2026-12-09">2026. december 9.</time><div><small>Rólunk.at · partnerprogram beszámolója</small><h4><a href="https://rolunk.at/kultura/a-tudomany-nem-az-emlekezet-ellenfele/">A tudomány nem az emlékezet ellenfele</a></h4><p>Független sajtóbeszámoló az 1956-os tudományos konferenciáról és a diákfilm bemutatójáról.</p><p class="press-program">Kapcsolódik: <a href="#event-1956-elmeselve">1956 elmesélve – Be Smart Kids Club filmje az ÖIUS-konferencián</a> · <a href="#program-be-smart-kids">Be Smart Kids Club</a></p></div></article>
 <article class="press-entry"><time datetime="2026-12-09">2026. december 9.</time><div><small>Rólunk.at · sajtómegjelenés</small><h4><a href="https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/">Mikulásváró koncert Kovácsovics Fruzsival</a></h4><p>A BMI, az Iskolaegyesület és az AMAPED közös, ötödik városházi Mikulás-ünnepe.</p><p class="press-program">Kapcsolódik: <a href="#event-becsi-magyar-mikulas">Télapóváró koncert Kovácsovics Fruzsinával</a></p></div></article>
 </div>
-<h3 id="digitalis-2026" class="report-subhead">Digitalizáció, közösségi projektek</h3><p class="report-intro">A magyar nyelv nemcsak a tanteremben él. A Be Smart Kids Club fiataljai digitális ötletekkel, filmekkel és közösségi tudástárakkal is segítik a magyar közösségeket.</p><div class="report-highlights">
+<h3 id="digitalis-2026" class="report-subhead">Digitalizáció, közösségi projektek</h3><p class="report-intro">A magyar nyelv nemcsak a tanteremben él. A Be Smart Kids Club fiataljai digitális ötletekkel, filmekkel és közösségi tudástárakkal is segítik a magyar közösségeket.</p>
+<article class="finder-story" id="programvalaszto-2026">
+<h4>Három intézmény, egy Programválasztó</h4>
+<p>Hol van szombaton magyaróra? Melyik kerületben találunk néptáncot egy óvodásnak? Korábban több honlapon kellett utánanézni a válaszoknak. Ezért 2026-ban a Be Smart Kids Club fiataljaival létrehoztuk a <a href="https://programvalaszto.magyariskola.at/">Programválasztót</a>.</p>
+<p>Iskolánk történetében először gyűjtöttük össze egyetlen kereshető felületen a <strong>Bécsi Magyar Iskola, az AMAPED és a Bécsi Magyar Iskolaegyesület</strong> meghirdetett magyar nyelvű képzéseit, foglalkozásait és közösségi programjait. Korosztály, nap, helyszín és programtípus szerint egyszerre kereshettek mindhárom intézmény kínálatában.</p>
+<p>Bécs városának kínálatából is válogattunk. Ugyanitt böngészhettek a zeneiskolai képzések, az úszótanfolyamok és a könyvtári gyerekprogramok között. A városi programokat külön jelöltük, mert ezek között más nyelvű foglalkozások is vannak.</p>
+<nav aria-label="A Programválasztó kínálata"><a href="https://programvalaszto.magyariskola.at/foglalkozasok.html">Magyar programok keresése →</a><a href="https://programvalaszto.magyariskola.at/foglalkozasok.html#varosi-programok">Bécsi városi programok →</a></nav>
+</article>
+<div class="report-highlights">
 <article class="report-highlight"><h4><a href="https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/">Be Smart Kids Club</a></h4><p>magyar nyelvű digitális alkotóműhely</p></article>
 <article class="report-highlight"><h4><a href="https://1956.vipach.at/">’56 a jövő szemével</a></h4><p>történeti projekt; dokumentumfilm az ÖIUS-konferencián</p></article>
-<article class="report-highlight"><h4><a href="https://programvalaszto.magyariskola.at/">Programválasztó</a></h4><p>az iskolai és partnerprogramok könnyebb megtalálása</p></article>
 <article class="report-highlight"><h4><a href="https://www.diaszporaterkep.hu/">Diaszpóra Térkép (DÖR)</a></h4><p>a magyar közösségek felkutatása a Be Smart Kids Club csapatával</p></article>
 <article class="report-highlight"><h4><a href="https://tanarok.magyariskola.at/">Tanárok és foglalkozásvezetők</a></h4><p>az iskola szakmai közösségének bemutatása</p></article>
 <article class="report-highlight"><h4><a href="https://orbita.magyariskola.at/">ORBITA</a></h4><p>ingyenes, magyar nyelvű kísérleti csillagászati tanulási alkalmazás</p></article>
