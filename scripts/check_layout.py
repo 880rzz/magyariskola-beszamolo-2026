@@ -41,8 +41,8 @@ with sync_playwright() as pw:
         launcher.click();assert modal.is_visible() and p.locator('#orbitaIntroClose').evaluate('el=>el===document.activeElement')
         r=modal.bounding_box();assert r['x']>=0 and r['x']+r['width']<=width+1 and r['y']>=0 and r['y']+r['height']<=height+1
         p.keyboard.press('Escape');assert modal.is_hidden() and launcher.evaluate('el=>el===document.activeElement')
-        launcher.click();p.route('https://orbita.magyariskola.at/',lambda r:r.fulfill(status=200,body='ORBITA test destination'));p.locator('#orbitaAppLink').click();assert p.url=='https://orbita.magyariskola.at/';p.go_back(wait_until='domcontentloaded')
-        support=p.locator('a.school-support');support.focus();assert support.evaluate('el=>el===document.activeElement');p.route('https://www.magyariskola.at/donate',lambda r:r.fulfill(status=200,body='Donation test destination'));support.click();assert p.url=='https://www.magyariskola.at/donate';p.go_back(wait_until='domcontentloaded')
+        launcher.click();p.route('https://orbita.magyariskola.at/',lambda r:r.fulfill(status=200,body='ORBITA test destination'));p.locator('#orbitaAppLink').click();p.wait_for_url('https://orbita.magyariskola.at/',wait_until='load');assert p.url=='https://orbita.magyariskola.at/';p.go_back(wait_until='domcontentloaded')
+        support=p.locator('a.school-support');support.focus();assert support.evaluate('el=>el===document.activeElement');p.route('https://www.magyariskola.at/donate',lambda r:r.fulfill(status=200,body='Donation test destination'));support.click();p.wait_for_url('https://www.magyariskola.at/donate',wait_until='load');assert p.url=='https://www.magyariskola.at/donate';p.go_back(wait_until='domcontentloaded')
         assert not errors,(width,errors)
         p.evaluate('window.scrollTo(0,0)')
         if width in (390,1440):p.screenshot(path=f'/tmp/bmi-compact-{width}.png')
