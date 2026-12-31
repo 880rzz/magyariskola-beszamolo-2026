@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2026-12-31-v1",
+  "schemaVersion": "2026-12-31-v2",
   "canonical": "https://2026.magyariskola.at/",
   "title": "Bécsi Magyar Iskola — 2026-os éves beszámoló",
   "asOf": "2026-12-30",
@@ -1018,24 +1018,6 @@
       "source": "https://www.magyariskola.at/event-details/becscraft-nyari-tabor-2026-julius-27-31"
     },
     {
-      "id": "gimi-dramatabor",
-      "title": "Film a színpadon – Nyári Drámatábor",
-      "date": "2026-08-17",
-      "endDate": "2026-08-21",
-      "status": "announced",
-      "source": "https://volksgruppen.orf.at/magyarok/stories/3366495/",
-      "note": "A nyári táborajánlóban szereplő augusztusi drámahét."
-    },
-    {
-      "id": "targyak-titkos-elete",
-      "title": "A tárgyak titkos élete",
-      "date": "2026-08-24",
-      "endDate": "2026-08-28",
-      "status": "announced",
-      "source": "https://rolunk.at/aktualis/nyari-taborok-ausztriaban-2026/",
-      "note": "Meghirdetett augusztusi vizuális alkotótábor; megtartásáról külön beszámolót még nem találtunk."
-    },
-    {
       "id": "taltos-dob-gyerekeknek-becsben",
       "title": "Táltos dob gyerekeknek Bécsben",
       "date": "2026-09-27",
@@ -1343,11 +1325,9 @@
       "url": "https://rolunk.at/aktualis/nyari-taborok-ausztriaban-2026/",
       "publisher": "Rólunk.at",
       "type": "programajánló",
-      "summary": "A nyári táborok meghirdetett programjai, köztük a két augusztusi alkotótábor.",
+      "summary": "A nyári táborok programajánlója; a beszámolóban a júliusi táborokhoz kapcsolódik.",
       "topic": "táborok",
       "relatedIds": [
-        "gimi-dramatabor",
-        "targyak-titkos-elete",
         "idoutazotabor",
         "meses-vilag-tabor-2026",
         "az-elemek-tanca",
@@ -1559,23 +1539,6 @@
       "checkedAt": "2026-12-31",
       "discoverySources": [
         "Rólunk BMI címkearchívum"
-      ]
-    },
-    {
-      "date": "2026-08-11",
-      "dateKind": "publicationDate",
-      "title": "Nyári színjátszó-tábor gimiseknek",
-      "url": "https://volksgruppen.orf.at/magyarok/stories/3366495/",
-      "publisher": "ORF Magyarok",
-      "type": "programajánló",
-      "summary": "A Film a színpadon című augusztusi drámatábor meghirdetése.",
-      "topic": "drámatábor",
-      "relatedIds": [
-        "gimi-dramatabor"
-      ],
-      "checkedAt": "2026-12-31",
-      "discoverySources": [
-        "BMI ORF-archívum"
       ]
     },
     {

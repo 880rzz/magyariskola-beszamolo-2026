@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Check the BMI annual report's public integrity, metric scope and asset links."""
-import hashlib
 import json
 import re
 from collections import Counter
@@ -77,8 +76,6 @@ for file in p.files + [x for x in p.links if not x.startswith(("https://","http:
 for frag in (x[1:] for x in p.links if x.startswith("#")):
     assert frag in p.ids, frag
 assert "assets/bmi-40-zold-arany.webp" in p.files
-assert hashlib.sha256((root/"bmi_video_tomoritett.mp4").read_bytes()).hexdigest()=="936a53b9a5188426aa6988e9746c0a6c4b5dee0ffcc8ab74053bbcac0c654e72"
-assert hashlib.sha256((root/"assets/tanevfilm-elo.jpg").read_bytes()).hexdigest()=="044792b1f7d8ae3ef88e647d5192a6458efb652506a86a39fadb03df9d40380c"
 assert (root/"assets/bmi-40-zold-arany.webp").read_bytes()[:4] == b"RIFF"
 assert len(body.encode()) < 160_000
 for x in root.glob("*.json"): read_json(x.name)
@@ -96,17 +93,17 @@ for fn in ("llms.txt","ai.txt","README.md"):
 print("BMI report: 39 distinct ended records, 29 programme types, 261 scoped date entries; separate metrics, entity alias, assets, HTML, JSON and sitemap all validated.")
 editorial = read_json("annual-editorial-2026.json")
 press = editorial["pressArchive"]
-assert len(press) == 35 and len({x["url"] for x in press}) == 35
+assert len(press) == 34 and len({x["url"] for x in press}) == 34
 assert [x["date"] for x in press] == sorted(x["date"] for x in press)
 assert all(x["url"] in p.links and x["checkedAt"] == "2026-12-31" for x in press)
 assert len(editorial["programs"]) == 36 and len({x["id"] for x in editorial["programs"]}) == 36
-assert len(editorial["events"]) == 48 and len({x["id"] for x in editorial["events"]}) == 48
+assert len(editorial["events"]) == 46 and len({x["id"] for x in editorial["events"]}) == 46
 assert all(("program-"+i in p.ids or "event-"+i in p.ids) for x in press for i in x["relatedIds"])
 assert all(x["source"] in p.links for x in editorial["programs"]+editorial["events"])
 assert editorial["schoolWiki"] in p.links
 assert "https://2026.magyariskola.at/annual-editorial-2026.json" in locs
 assert "RSVP" not in body.split('<section id="calendar2026"')[1].split('</section>')[0]
-print("Editorial archive: 35 dated articles, 36 programme entries, 48 timeline entries; all linked and verified.")
+print("Editorial archive: 34 dated articles, 36 programme entries, 46 timeline entries; all linked and verified.")
 assert "orbitaLauncher" in p.ids and "orbitaAppLink" in p.ids and "orbitaIntro" in p.ids
 assert 'assets/orbita-icon.svg' in p.files and p.links.count('https://orbita.magyariskola.at/') >= 3
 assert 'https://orbita.magyariskola.at/#application' in {x.get('@id') for x in graph['@graph']}
@@ -129,3 +126,10 @@ assert editorial["sourceRepos"]["BMITANAROK"] == "35f3f6df7db2ba6b5df79c9792da0d
 assert "jegyalapú becslés, nem egyedi létszám" in body
 assert "2026/27-es névsorra" in body
 print("Headline metrics: exact requested copy, 33 deduplicated documented types and ticket/directory interpretation preserved.")
+
+# Owner correction: no archived school-year film or unverified August camp entries.
+assert "video" not in p.ids and "#video" not in p.links and "<video" not in body
+assert not (root/"bmi_video_tomoritett.mp4").exists()
+assert not (root/"assets/tanevfilm-elo.jpg").exists()
+assert not {"gimi-dramatabor", "targyak-titkos-elete"} & {x["id"] for x in editorial["events"]}
+assert not any("3366495" in x for x in (body, json.dumps(editorial), json.dumps(graph)))

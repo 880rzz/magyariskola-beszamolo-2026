@@ -11,7 +11,7 @@ with sync_playwright() as pw:
         p=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
         p.route('https://**',lambda route:route.abort());errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url,wait_until='domcontentloaded')
         p.wait_for_function("document.querySelector('.hero-logo').naturalWidth===512")
-        assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==35
+        assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==34
         assert p.locator('#ferris26 .cabin26').count()==16
         assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='none'
         assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationName')=='none'
@@ -50,7 +50,8 @@ with sync_playwright() as pw:
         p.locator('#query26').fill('rumini');assert p.locator('#results26 a').count()>0
         p.locator('#results26 a').first.click();assert p.locator('#search26').is_hidden() and p.evaluate('!!document.getElementById(location.hash.slice(1))')
         find.click();p.locator('#query26').fill('zzzz12345');assert 'Nincs találat' in p.locator('#hits26').inner_text();p.keyboard.press('Escape');assert p.locator('#search26').is_hidden()
-        p.locator('.bottom26 a[href="#video"]').click();assert p.evaluate('location.hash')=='#video'
+        assert p.locator('#video, video, .bottom26 a[href="#video"], #event-gimi-dramatabor, #event-targyak-titkos-elete').count()==0
+        assert p.locator('.bottom26 a,.bottom26 button').count()==3
         p.locator('.bottom26 a[href="#top"]').click();p.wait_for_function('scrollY<2')
         assert p.locator('.mast-shell26 #orbitaLauncher').count()==1 and p.locator('.bottom26 #orbitaLauncher').count()==0
         support=p.locator('a.school-support');launcher=p.locator('#orbitaLauncher');modal=p.locator('#orbitaIntro')
