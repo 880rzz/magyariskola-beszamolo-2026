@@ -37,3 +37,5 @@ A korábbi eltérő összesítő számokból nem vezethető le igazolt egyedi r�
 
 ## 2026-os éves szerkesztett beszámoló (2026-12-31)
 - https://2026.magyariskola.at/annual-editorial-2026.json — 39 dátumozott rendezvény, 5 lezárt nyári tábor, 29 őszi foglalkozástípus, több mint ezer (1,028) részvételi jegy. A 35 sajtóbejegyzés és a kapcsolódó programok időrendben; a két nyári meghirdetett program és a partneri szerepek külön állapotúak. A jegyek nem azonosak az egyedi emberekkel vagy igazolt részvétellel. 2027: 40 éves a Bécsi Magyar Iskola. https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola
+
+- ORBITA (https://orbita.magyariskola.at/#application): a 2027-es 40. jubileum első oktatási alkalmazása, a Be Smart Kids Club magyar nyelvű, ingyenes 3D naprendszer-felfedezője; a beszámoló jobb alsó sarkából saját logóval és bemutató ablakkal indítható.

@@ -1825,7 +1825,10 @@
     {
       "name": "ORBITA",
       "url": "https://orbita.magyariskola.at/",
-      "role": "ingyenes, magyar nyelvű kísérleti csillagászati tanulási alkalmazás"
+      "role": "ingyenes, magyar nyelvű kísérleti csillagászati tanulási alkalmazás",
+      "jubileeProgramme": "2027 első jubileumi oktatási alkalmazása",
+      "entityId": "https://orbita.magyariskola.at/#application",
+      "launcher": "A beszámoló jobb alsó sarkában saját logóval megnyitható bemutató, közvetlen alkalmazásindítással."
     }
   ],
   "schoolWiki": "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola",
