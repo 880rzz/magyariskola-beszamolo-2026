@@ -12,6 +12,13 @@ with sync_playwright() as pw:
         p.route('https://**',lambda route:route.abort());errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url,wait_until='domcontentloaded')
         p.wait_for_function("document.querySelector('.hero-logo').naturalWidth===512")
         assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==35
+        links=p.locator('a.report-stat-link');assert links.count()==3
+        assert links.evaluate_all('els=>els.map(e=>e.href)')==['https://www.magyariskola.at/multbeli-esemenyek','https://programvalaszto.magyariskola.at/','https://tanarok.magyariskola.at/']
+        assert p.locator('.report-stat').first.evaluate('el=>el.tagName')=='DIV'
+        for card in links.all():
+            assert card.bounding_box()['height']>=44 and card.bounding_box()['width']>=44
+            card.focus();assert card.evaluate('el=>el===document.activeElement')
+        p.evaluate('window.scrollTo(0,0)')
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
         mast=p.locator('.mast-shell26');bar=p.locator('.bottom26');hb=mast.bounding_box();fb=bar.bounding_box()
         assert mast.evaluate("el=>getComputedStyle(el).position==='fixed'") and bar.evaluate("el=>getComputedStyle(el).position==='fixed'")
@@ -47,4 +54,9 @@ with sync_playwright() as pw:
         p.evaluate('window.scrollTo(0,0)')
         if width in (390,1440):p.screenshot(path=f'/tmp/bmi-compact-{width}.png')
         p.close();print(f'{width}×{height}: fixed bars, all chapter collapses, crosslinks, search, top ORBITA and support',flush=True)
+    for destination in ['https://www.magyariskola.at/multbeli-esemenyek','https://programvalaszto.magyariskola.at/','https://tanarok.magyariskola.at/']:
+        test=browser.new_page(viewport={'width':390,'height':844},reduced_motion='reduce')
+        test.route('https://**',lambda route:route.abort());test.route(destination,lambda route:route.fulfill(status=200,body='Verified test destination'));test.goto(url,wait_until='domcontentloaded')
+        test.locator(f'a.report-stat-link[href="{destination}"]').focus();test.keyboard.press('Enter');test.wait_for_url(destination,wait_until='load');assert test.url==destination;test.close()
+    print('All three card destinations verified by real keyboard navigation to intercepted public URLs.')
     p=browser.new_page(viewport={'width':1440,'height':900},reduced_motion='no-preference');p.goto(url,wait_until='domcontentloaded');motion=p.locator('#motion26');assert motion.is_visible();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='wheelCycle26';motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='paused';motion.click();assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationPlayState')=='running';p.close();browser.close();print('Vector movement pause/resume and reduced motion verified.')
