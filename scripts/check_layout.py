@@ -32,6 +32,27 @@ with sync_playwright() as pw:
         rect = support.bounding_box()
         assert rect["height"] >= 44 and rect["x"] >= 0 and rect["x"] + rect["width"] <= width, width
         assert rect["y"] + rect["height"] <= 900 and width - (rect["x"] + rect["width"]) <= 20, width
+        launcher=p.locator("#orbitaLauncher")
+        assert launcher.is_visible() and launcher.get_attribute("href")=="https://orbita.magyariskola.at/", width
+        lr=launcher.bounding_box()
+        assert lr["height"]>=44 and lr["x"]>=0 and lr["x"]+lr["width"]<=width, width
+        assert lr["y"]+lr["height"]+4<=rect["y"], width
+        assert p.locator("#orbitaIntro").is_hidden(), width
+        launcher.click()
+        modal=p.locator("#orbitaIntro")
+        assert modal.is_visible() and p.locator("#orbitaAppLink").get_attribute("href")=="https://orbita.magyariskola.at/", width
+        mr=modal.bounding_box()
+        assert mr["x"]>=0 and mr["x"]+mr["width"]<=width and mr["y"]>=0 and mr["y"]+mr["height"]<=900, width
+        if width == 390:
+            p.screenshot(path="/tmp/bmi-orbita-modal-390.png")
+        assert p.locator("#orbitaIntroClose").evaluate("(el) => document.activeElement===el"), width
+        p.keyboard.press("Escape")
+        assert modal.is_hidden() and launcher.evaluate("(el) => document.activeElement===el"), width
+        launcher.click()
+        p.route("https://orbita.magyariskola.at/",lambda route:route.fulfill(status=200,body="Verified ORBITA destination"))
+        p.locator("#orbitaAppLink").click()
+        assert p.url=="https://orbita.magyariskola.at/", width
+        p.go_back(wait_until="domcontentloaded")
         support.focus()
         assert support.evaluate("(el) => document.activeElement === el"), width
         # Intercept the authorized destination in the test: navigation, not a payment.

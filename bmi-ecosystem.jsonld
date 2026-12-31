@@ -380,7 +380,36 @@
         "https://tanarok.magyariskola.at/",
         "https://2026.magyariskola.at/annual-editorial-2026.json",
         "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola"
+      ],
+      "mentions": [
+        {
+          "@id": "https://orbita.magyariskola.at/#application"
+        }
       ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://orbita.magyariskola.at/#application",
+      "name": "Orbita – Naprendszer 3D",
+      "url": "https://orbita.magyariskola.at/",
+      "inLanguage": "hu",
+      "applicationCategory": "EducationalApplication",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://orbita.magyariskola.at/#be-smart-kids-club"
+      },
+      "publisher": {
+        "@id": "https://www.magyariskola.at/#organization"
+      },
+      "description": "A Bécsi Magyar Iskola 40. jubileumára készült, ingyenes magyar nyelvű interaktív csillagászati oktatási alkalmazás."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://orbita.magyariskola.at/#be-smart-kids-club",
+      "name": "Bécsi Magyar Iskola Be Smart Kids Club",
+      "parentOrganization": {
+        "@id": "https://www.magyariskola.at/#organization"
+      }
     }
   ]
 }

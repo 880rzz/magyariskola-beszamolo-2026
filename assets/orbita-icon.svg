@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Orbita – jelvény</title><desc id="desc">Ezüst és türkiz pálya, arany kísérőpont és mélykék égitest az Orbita saját emblémájában.</desc>
+<defs><radialGradient id="base" cx="33%" cy="24%" r="87%"><stop stop-color="#1C3555"/><stop offset="1" stop-color="#080F22"/></radialGradient><linearGradient id="o" x1=".04" x2=".95" y1=".12" y2=".88"><stop stop-color="#F8FCFF"/><stop offset="1" stop-color="#66D7E6"/></linearGradient><linearGradient id="ring" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#79DDED"/><stop offset="1" stop-color="#E7F7FF"/></linearGradient><radialGradient id="dot" cx="30%" cy="28%" r="75%"><stop stop-color="#FFF1C7"/><stop offset="1" stop-color="#D7A55C"/></radialGradient></defs>
+<rect x="28" y="28" width="456" height="456" rx="113" fill="url(#base)" stroke="#2B496A" stroke-width="2"/>
+<!-- A középpontot az O betűből képzett nyitott pályakör rajzolja ki. -->
+<circle cx="256" cy="256" r="120" fill="none" stroke="url(#o)" stroke-width="23" stroke-linecap="round" stroke-dasharray="654 100" transform="rotate(-34 256 256)"/>
+<path d="M104 320 C135 374 267 346 367 268 C448 205 424 159 359 158" fill="none" stroke="url(#ring)" stroke-width="11" stroke-linecap="round"/>
+<path d="M123 278 C161 217 238 172 307 159" fill="none" stroke="#6BBEDC" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+<circle cx="364" cy="158" r="20" fill="url(#dot)" stroke="#FFF5DD" stroke-width="2"/>
+<circle cx="165" cy="120" r="4" fill="#E7F7FF" opacity=".9"/>
+<circle cx="365" cy="374" r="4" fill="#77D4E8" opacity=".85"/>
+</svg>

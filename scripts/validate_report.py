@@ -107,3 +107,9 @@ assert editorial["schoolWiki"] in p.links
 assert "https://2026.magyariskola.at/annual-editorial-2026.json" in locs
 assert "RSVP" not in body.split('<section id="calendar2026"')[1].split('</section>')[0]
 print("Editorial archive: 35 dated articles, 36 programme entries, 48 timeline entries; all linked and verified.")
+assert "orbitaLauncher" in p.ids and "orbitaAppLink" in p.ids and "orbitaIntro" in p.ids
+assert 'assets/orbita-icon.svg' in p.files and p.links.count('https://orbita.magyariskola.at/') >= 3
+assert 'https://orbita.magyariskola.at/#application' in {x.get('@id') for x in graph['@graph']}
+assert "2027 · első jubileumi alkalmazásunk" in body
+assert "<script" not in (root/"assets/orbita-icon.svg").read_text()
+print("ORBITA: official local logo, accessible dialog, direct app destination, same entity ID and first jubilee app label.")
