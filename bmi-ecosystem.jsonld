@@ -141,7 +141,7 @@
         "@id": "https://www.magyariskola.at/#organization"
       },
       "inLanguage": "hu-AT",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "mentions": {
         "@id": "https://2026.magyariskola.at/#report"
       }
@@ -183,10 +183,10 @@
       "@id": "https://2026.magyariskola.at/#calendar2026",
       "name": "Bécsi Magyar Iskola – 2026-os éves beszámoló",
       "url": "https://2026.magyariskola.at/#calendar2026",
-      "description": "2026. január 1. – december 30. naptári éves program- és eseményösszesítés Bécsben és Badenben. A 39 dátumozott lezárt eseményrekord 1 028 eladott jegye és 57 igen RSVP-je külön mutató, nem egyedi résztvevők vagy tényleges látogatók száma. A 2027-es jubileum külön időszak.",
+      "description": "A Bécsi Magyar Iskola 2026-os éves beszámolója: több mint ezer részvételi jegy, 39 dátumozott rendezvény, 5 nyári tábor és 29 őszi foglalkozástípus; időrendi sajtóarchívum és 2027-es 40. jubileum.",
       "temporalCoverage": "2026-01-01/2026-12-30",
       "inLanguage": "hu-AT",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "about": {
         "@id": "https://www.magyariskola.at/#organization"
       },
@@ -199,60 +199,187 @@
       "citation": [
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/kultura/a-papirtol-a-szinpadig-egy-gyerekmusical-margojara/",
-          "name": "Saját musical született"
+          "name": "Erős jelenlét 2026-ban is",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3336275/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/aktualis/hetvegi-magyar-iskolak-talalkozoja-budapesten/",
-          "name": "Hétvégi Magyar Iskolák Találkozója"
+          "name": "Hírösszefoglaló: ez történt 2025 decemberében",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3336654/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/kultura/gyogyteak-es-fufejek-a-becsi-magyar-iskolaban/",
-          "name": "Virágcsere és közös alkotás"
+          "name": "A kétnyelvűség ajándék",
+          "url": "https://rolunk.at/magazin/a-ketnyelvuseg-ajandek/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://volksgruppen.orf.at/magyarok/stories/3353774/",
-          "name": "OlvaSHOW: 22 csapat, több mint 70 diák"
+          "name": "BMI: a félév közben is lehet csatlakozni",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3341569/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/",
-          "name": "Be Smart Kids Club – digitális alkotás"
+          "name": "Idén is Hétvégi Magyar Iskolák Találkozója",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3343911/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://volksgruppen.orf.at/magyarok/stories/3359672/",
-          "name": "Nyár Ünnep és évzáró"
+          "name": "A papírtól a színpadig – egy gyerekmusical margójára",
+          "url": "https://rolunk.at/kultura/a-papirtol-a-szinpadig-egy-gyerekmusical-margojara/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://volksgruppen.orf.at/magyarok/stories/3362096/",
-          "name": "Időutazó nyári tábor"
+          "name": "Hétvégi Magyar Iskolák Találkozója Budapesten",
+          "url": "https://rolunk.at/aktualis/hetvegi-magyar-iskolak-talalkozoja-budapesten/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/nepcsoportunk/a-magyar-nyelvhez-jo-dolgok-kapcsolodnak-ovodai-foglalkozasok-becsben-es-badenben/",
-          "name": "Óvodai magyar közösség Bécsben és Badenben"
+          "name": "Irodalmi pályázat és versolvasás Bécsben",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3345686/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/aktualis/iden-eloszor-badenben-is-indit-csoportot-a-bmi/",
-          "name": "Új magyar nyelvi csoport Badenben"
+          "name": "Megemlékezések Ausztria-szerte",
+          "url": "https://rolunk.at/magazin/megemlekezesek-ausztria-szerte/"
         },
         {
           "@type": "CreativeWork",
-          "url": "https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/",
-          "name": "Ötödik városházi Mikulás-ünnep"
+          "name": "Gyógyteák és fűfejek a Bécsi Magyar Iskolában",
+          "url": "https://rolunk.at/kultura/gyogyteak-es-fufejek-a-becsi-magyar-iskolaban/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Nyári táborok Ausztriában – 2026",
+          "url": "https://rolunk.at/aktualis/nyari-taborok-ausztriaban-2026/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Rekordlétszám a 8. OlvaShow rendezvényén",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3353774/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Az OlvaShow idén bállal varázsolta el a bécsi magyar gyerekeket",
+          "url": "https://rolunk.at/kultura/az-olvashow-iden-ballal-varazsolta-el-a-becsi-magyar-gyerekeket/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Régi telefonok új élete – Digitális újrahasznosítás",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3354195/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Időutazástól a Minecraft világáig – nyári táborok",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3357751/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "„A fiataloknak ma már bizonyíték kell” – egy bécsi kreatív közösség új generációt épít",
+          "url": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Nyár Ünnep és évzáró a BMI-ben",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3359672/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "„A jogok megvannak – csak nem érvényesítik őket”",
+          "url": "https://www.becsinaplo.at/post/a-jogok-megvannak-csak-nem-ervenyesitik-oket"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Időutazó táborozók a BMI-ben",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3362096/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "„10 évvel ezelőtt nem gondoltam volna, hogy a nézők majd egyszer SVUNG-os pólóban vonulnak ki”",
+          "url": "https://rolunk.at/aktualis/10-evvel-ezelott-nem-gondoltam-volna-hogy-a-nezok-majd-egyszer-svung-os-poloban-vonulnak-ki-video/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "12 éve ingázik Bezenyéről Bécsbe, hogy magyarul tanítsa a gyerekeket",
+          "url": "https://rolunk.at/kultura/12-eve-ingazik-bezenyerol-becsbe-hogy-magyarul-tanitsa-a-gyerekeket/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Időgéppel játszottak a BMI táborában",
+          "url": "https://rolunk.at/aktualis/idogeppel-jatszottak-a-bmi-taboraban/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Nyári színjátszó-tábor gimiseknek",
+          "url": "https://volksgruppen.orf.at/magyarok/stories/3366495/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Magyar szó, közös játék – nyári táborok a Bécsi Magyar Iskolában",
+          "url": "https://www.becsinaplo.at/post/magyar-szo-kozos-jatek-nyari-taborok-a-becsi-magyar-iskolaban"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "A magyar nyelvhez jó dolgok kapcsolódnak – óvodai foglalkozások Bécsben és Badenben",
+          "url": "https://rolunk.at/nepcsoportunk/a-magyar-nyelvhez-jo-dolgok-kapcsolodnak-ovodai-foglalkozasok-becsben-es-badenben/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Hamarosan becsengetnek!",
+          "url": "https://rolunk.at/aktualis/hamarosan-becsengetnek/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Magyar oktatás Bécsben",
+          "url": "https://www.becsinaplo.at/post/tobb-mint-egyesuleti-iskolak-a-magyaroktatas-uj-utjai-becsben"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Idén először Badenben is indít csoportot a BMI",
+          "url": "https://rolunk.at/aktualis/iden-eloszor-badenben-is-indit-csoportot-a-bmi/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "„Feladatunk, hogy támogassuk a népcsoportot, és a diaszpórát befogadjuk” – Köztünk #1",
+          "url": "https://rolunk.at/nepcsoportunk/seidler-andrea-koztunk-1/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Amikor a pillanatból kiállítás születik – megnyílt a SPONTÁN fotókiállítás Bécsben",
+          "url": "https://www.becsiszelet.at/post/spontan-fotokiallitas-megnyito-becs-2026/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "„Nagyon fontos lenne, hogy visszajelezzenek a munkánkról”- Köztünk #3",
+          "url": "https://rolunk.at/kultura/nagyon-fontos-lenne-hogy-visszajelezzenek-a-munkankrol-koztunk-3/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ruhacsere party- Bécsi Magyar Iskola",
+          "url": "https://rolunk.at/esemenyek/ruhacsere-party-becsi-magyar-iskola/?occurrence=2026-11-22"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "1956 újra elmesélve – az ÖIUS konferenciája Bécsben",
+          "url": "https://www.kozpontiszovetseg.at/post/1956-ujra-elmeselve-oius-konferencia-becs/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "A tudomány nem az emlékezet ellenfele",
+          "url": "https://rolunk.at/kultura/a-tudomany-nem-az-emlekezet-ellenfele/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Mikulásváró koncert Kovácsovics Fruzsival",
+          "url": "https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/"
         }
       ],
       "relatedLink": [
         "https://2026.magyariskola.at/calendar-2026.json",
         "https://2026.magyariskola.at/report-facts.json",
         "https://programvalaszto.magyariskola.at/",
-        "https://tanarok.magyariskola.at/"
+        "https://tanarok.magyariskola.at/",
+        "https://2026.magyariskola.at/annual-editorial-2026.json",
+        "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola"
       ]
     }
   ]

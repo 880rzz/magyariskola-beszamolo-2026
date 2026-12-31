@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://2026.magyariskola.at/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://2026.magyariskola.at/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://2026.magyariskola.at/llms.txt</loc></url>
   <url><loc>https://2026.magyariskola.at/ai.txt</loc></url>
   <url><loc>https://2026.magyariskola.at/report-facts.json</loc></url>
@@ -8,4 +8,5 @@
   <url><loc>https://2026.magyariskola.at/bmi-education-positioning.json</loc></url>
   <url><loc>https://2026.magyariskola.at/rolunk-authority.json</loc></url>
   <url><loc>https://2026.magyariskola.at/calendar-2026.json</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://2026.magyariskola.at/annual-editorial-2026.json</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

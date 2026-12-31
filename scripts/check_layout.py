@@ -16,6 +16,7 @@ with sync_playwright() as pw:
         p.wait_for_function("document.querySelector('.hero-logo').complete && document.querySelector('.hero-logo').naturalWidth===512")
         assert p.locator(".report-stat").count() == 4, width
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+        assert p.locator(".press-entry").count() == 35, width
         assert p.locator("a[href='#rendezvenyek-2026']").is_visible(), width
         p.locator("a[href='#rendezvenyek-2026']").click()
         assert p.evaluate("location.hash") == "#rendezvenyek-2026", width

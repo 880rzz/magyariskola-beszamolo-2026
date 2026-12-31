@@ -1,0 +1,1838 @@
+{
+  "schemaVersion": "2026-12-31-v1",
+  "canonical": "https://2026.magyariskola.at/",
+  "title": "Bécsi Magyar Iskola — 2026-os éves beszámoló",
+  "asOf": "2026-12-30",
+  "lastReviewed": "2026-12-31",
+  "headlineMetrics": [
+    {
+      "value": "1 000+",
+      "label": "részvételi jegy",
+      "basis": "1028 értékesített jegy a dátumozott eseményekből, nem egyedi személyek."
+    },
+    {
+      "value": "39",
+      "label": "dátumozott rendezvény",
+      "basis": "39 dátumozott lezárt eseményrekord; a további együttműködések és meghirdetett események külön."
+    },
+    {
+      "value": "5",
+      "label": "nyári tábor",
+      "basis": "5 dátumozott lezárt nyári táborrekord, külön 2 meghirdetett augusztusi tábor."
+    },
+    {
+      "value": "29",
+      "label": "őszi foglalkozástípus",
+      "basis": "29 visszatérő/rugalmas 2026/27-es őszi programtípus; külön 7 történeti tavaszi téma, részben átfedéssel."
+    }
+  ],
+  "programs": [
+    {
+      "id": "borsofozde",
+      "title": "Borsófőzde",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "0–3 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-14",
+        "2026-09-21",
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-11-09",
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+      ],
+      "source": "https://www.magyariskola.at/event-details/borsofozde-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "ovoda",
+      "title": "Bécsi Magyar Óvoda",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "3–6 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-12",
+        "2026-09-19",
+        "2026-09-26",
+        "2026-10-03",
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-24",
+        "2026-11-07",
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-28",
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "source": "https://www.magyariskola.at/event-details/ovoda-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "ovoda-baden",
+      "title": "Bécsi Magyar Óvoda | Baden",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "3–6 év",
+      "location": "Friedrich-Schiller-Platz 1, 2500 Baden, Austria",
+      "listedDates2026": [
+        "2026-09-17",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-08",
+        "2026-10-15",
+        "2026-10-22",
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-26",
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+      ],
+      "source": "https://www.magyariskola.at/event-details/ovoda-baden-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "iskola-baden",
+      "title": "Magyar Iskola Badenben – „Ahol a magyar szó élménnyé válik”",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "7–8 év / 1–2. osztály",
+      "location": "Johannesgasse 9, 2500 Baden, Austria",
+      "listedDates2026": [
+        "2026-09-15",
+        "2026-09-22",
+        "2026-09-29",
+        "2026-10-06",
+        "2026-10-13",
+        "2026-10-20",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-15",
+        "2026-12-22"
+      ],
+      "source": "https://www.magyariskola.at/event-details/iskolabaden-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "aspern",
+      "title": "Magyar nyelv tanítás | Aspern",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "6–10 év / 1–4. osztály",
+      "location": "Wulzendorfstraße 1, 1220 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-29",
+        "2026-10-06",
+        "2026-10-13",
+        "2026-10-20",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-15",
+        "2026-12-22"
+      ],
+      "source": "https://www.magyariskola.at/event-details/magyaroktatas-kedd-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "seestadt",
+      "title": "Magyar nyelv tanítás | Seestadt",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "6–10 év / 1–4. osztály",
+      "location": "Sonnenallee 116, 1220 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-30",
+        "2026-10-07",
+        "2026-10-14",
+        "2026-10-21",
+        "2026-11-04",
+        "2026-11-11",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23"
+      ],
+      "source": "https://www.magyariskola.at/event-details/magyarnyelv-szerda-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "schweden-1",
+      "title": "Magyar nyelv tanítás | 1-es csoport",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "6–10 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-19",
+        "2026-09-26",
+        "2026-10-03",
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-24",
+        "2026-11-07",
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-28",
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "source": "https://www.magyariskola.at/event-details/magyarnyelv-schwedenplatz-1",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "schweden-2",
+      "title": "Magyar nyelv tanítás | 2-es csoport",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "nyelv",
+      "age": "10–14 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-19"
+      ],
+      "source": "https://www.magyariskola.at/event-details/magyarnyelv-schwedenplatz-2",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "alapozo",
+      "title": "Alapozó Terápia",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "jollet",
+      "age": "5–10 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-15",
+        "2026-09-22",
+        "2026-09-29",
+        "2026-10-06",
+        "2026-10-13",
+        "2026-10-20",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-15",
+        "2026-12-22"
+      ],
+      "source": "https://www.magyariskola.at/event-details/alapozoterapia-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "rajztabla",
+      "title": "RAJZTÁBLA – Rajzfoglalkozás",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "10–16 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-14",
+        "2026-09-21",
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-11-09",
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+      ],
+      "source": "https://www.magyariskola.at/event-details/rajztabla-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "varazsceruza",
+      "title": "Varázsceruza",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "9–14 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-17",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-08",
+        "2026-10-15",
+        "2026-10-22",
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-26",
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+      ],
+      "source": "https://www.magyariskola.at/event-details/varazsceruza-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "becscraft",
+      "title": "BÉCS-CRAFT Workshop",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "logika",
+      "age": "6–15 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-11-09",
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+      ],
+      "source": "https://www.magyariskola.at/event-details/becscraft-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "kicsi-svung",
+      "title": "Kicsi Svung – Dráma foglalkozás",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "8–13 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-14",
+        "2026-09-21",
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-11-09",
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+      ],
+      "source": "https://www.magyariskola.at/event-details/kicsisvung-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "mamut",
+      "title": "Bécsi Magyar Musical Társulat (MaMUT) – Musical Stúdió",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "7–12 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-10",
+        "2026-09-17",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-08",
+        "2026-10-15",
+        "2026-10-22",
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-26",
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+      ],
+      "source": "https://www.magyariskola.at/event-details/mammut-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "gimi-svung",
+      "title": "Gimi Svung – Magyar nyelvű drámafoglalkozás",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "14–18 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-18",
+        "2026-09-25",
+        "2026-10-02",
+        "2026-10-09",
+        "2026-10-16",
+        "2026-10-23",
+        "2026-11-06",
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-27",
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+      ],
+      "source": "https://www.magyariskola.at/event-details/gimisvung-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "filmes",
+      "title": "Filmes Műhely Workshop",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "13–17 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-29",
+        "2026-10-06",
+        "2026-10-13",
+        "2026-10-20",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-15",
+        "2026-12-22"
+      ],
+      "source": "https://www.magyariskola.at/event-details/filmesmuhely-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "sakk",
+      "title": "Sakk és Gondolkodásfejlesztés",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "logika",
+      "age": "6+",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-26"
+      ],
+      "source": "https://www.magyariskola.at/event-details/sakk-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "fecskeklub",
+      "title": "Fecske Klub",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "hagyomany",
+      "age": "8–14 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-10-20",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-15",
+        "2026-12-22"
+      ],
+      "source": "https://www.magyariskola.at/event-details/fecskeklub-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "vilagfa",
+      "title": "Táltos dob és örömzene",
+      "relationship": "partner",
+      "provider": "Regélő Fehér Táltos Hagyományőrző Egyesület",
+      "category": "mozgas",
+      "age": "3 éves kortól minden korosztálynak",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-11-28"
+      ],
+      "source": "https://taltosdob.magyariskola.at",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "napraforgocskak",
+      "title": "Napraforgócskák – Néptánc kicsiknek",
+      "relationship": "partner",
+      "provider": "Napraforgók",
+      "category": "mozgas",
+      "age": "6–15 év",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-09",
+        "2026-09-16",
+        "2026-09-23",
+        "2026-09-30",
+        "2026-10-07",
+        "2026-10-14",
+        "2026-10-21",
+        "2026-11-04",
+        "2026-11-11",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23"
+      ],
+      "source": "https://napraforgok.at/r%C3%B3lunk#napraforgocskak",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "cserkeszet",
+      "title": "Cserkészet",
+      "relationship": "partner",
+      "provider": "72. sz. Széchenyi István Cserkészcsapat",
+      "category": "hagyomany",
+      "age": "5–22 év: kiscserkész 5–10, cserkész 10–16, vándor 17–22",
+      "location": "Alliiertenstraße 2, 1020 Wien, Austria",
+      "listedDates2026": [],
+      "source": "https://cserkesz.at/cserkesz-raj/",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "fotoklub",
+      "title": "Láss a Mesterek Szemével: VIPACH Felnőtt Fotóklub",
+      "relationship": "bmi",
+      "provider": "BMI",
+      "category": "alkotas",
+      "age": "18+",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-10",
+        "2026-09-17",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-08",
+        "2026-10-15",
+        "2026-10-22",
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-19",
+        "2026-11-26",
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+      ],
+      "source": "https://www.magyariskola.at/event-details/fotoklub-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "fokusz",
+      "title": "FÓKUSZ-CSOPORT",
+      "relationship": "bmi-partner",
+      "provider": "BMI Partner Program",
+      "category": "jollet",
+      "age": "18+",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [],
+      "source": "https://www.magyariskola.at/event-details/fokuszcsoport-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "kezdo-neptanc",
+      "title": "Kezdő néptánc felnőtteknek",
+      "relationship": "partner",
+      "provider": "Napraforgók",
+      "category": "mozgas",
+      "age": "18+",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-07",
+        "2026-09-14",
+        "2026-09-21",
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-11-09",
+        "2026-11-16",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+      ],
+      "source": "https://napraforgok.at/r%C3%B3lunk#kezdocsoport",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "mos",
+      "title": "Microsoft Office Specialist (MOS) felkészítő tanfolyam",
+      "relationship": "bmi-partner",
+      "provider": "BMI Partner Program",
+      "category": "logika",
+      "age": "18+",
+      "location": "Online és Bécsben",
+      "listedDates2026": [],
+      "source": "https://mos.magyariskola.at",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "rekreacio",
+      "title": "ReKreáció – Kreatív Közösségi Kuckó",
+      "relationship": "bmi-partner",
+      "provider": "BMI Partner Program",
+      "category": "alkotas",
+      "age": "18+",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-10-04",
+        "2026-10-18",
+        "2026-11-15",
+        "2026-11-29",
+        "2026-12-13"
+      ],
+      "source": "https://www.magyariskola.at/event-details/rekreacio-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "zongoraoktatas",
+      "title": "Zongoraoktatás Kapolcsi-Szabó Leventével",
+      "relationship": "bmi",
+      "provider": "Bécsi Magyar Iskola",
+      "category": "alkotas",
+      "age": "7 éves kortól · gyerekeknek és felnőtteknek",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [],
+      "source": "https://www.magyariskola.at/event-details/zongoraoktatas-schwedenplatz",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "zenebona",
+      "title": "Zenebona – Zene. Kapcsolódás. Öröm.",
+      "relationship": "bmi-partner",
+      "provider": "Zenebona",
+      "category": "mozgas",
+      "age": "0–3 év",
+      "location": "Fleschgasse 15/1/1, 1130 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-23",
+        "2026-09-30",
+        "2026-10-07",
+        "2026-11-04",
+        "2026-11-11",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+      ],
+      "source": "https://zenebona.magyariskola.at",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "oromzene",
+      "title": "Együtt dobban Bécs – Közös örömzene",
+      "relationship": "bmi-partner",
+      "provider": "Regélő Fehér Táltos Hagyományőrző Egyesület",
+      "category": "mozgas",
+      "age": "Minden korosztály – kicsik és nagyok",
+      "location": "Schwedenplatz 2, 1010 Wien, Austria",
+      "listedDates2026": [
+        "2026-09-27",
+        "2026-10-24",
+        "2026-11-28"
+      ],
+      "source": "https://www.magyariskola.at/event-details/oromzene-2026",
+      "status": "listed-offer-not-attendance",
+      "period": "2026/27-es őszi kínálat"
+    },
+    {
+      "id": "baba-mama",
+      "title": "Baba-mama csevegő",
+      "category": "nyelv",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://www.magyariskola.at/tortenetunk",
+      "status": "historical-theme",
+      "relatedProgram": "borsofozde"
+    },
+    {
+      "id": "iskola-elokeszito",
+      "title": "Iskola-előkészítő",
+      "category": "nyelv",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://volksgruppen.orf.at/magyarok/stories/3341569/",
+      "status": "historical-theme",
+      "relatedProgram": null
+    },
+    {
+      "id": "sztoricsoport",
+      "title": "Sztoricsoport",
+      "category": "hagyomany",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://www.magyariskola.at/tortenetunk",
+      "status": "historical-theme",
+      "relatedProgram": "fecskeklub"
+    },
+    {
+      "id": "gitar",
+      "title": "Gitárképzés",
+      "category": "alkotas",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://volksgruppen.orf.at/magyarok/stories/3341569/",
+      "status": "historical-theme",
+      "relatedProgram": null
+    },
+    {
+      "id": "divattervezes",
+      "title": "Divattervezés / varroda",
+      "category": "alkotas",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://www.magyariskola.at/tortenetunk",
+      "status": "historical-theme",
+      "relatedProgram": null
+    },
+    {
+      "id": "be-smart-kids",
+      "title": "Be Smart Kids Club",
+      "category": "logika",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/",
+      "status": "historical-theme",
+      "relatedProgram": null
+    },
+    {
+      "id": "vipach-fotosuli",
+      "title": "VIPACH fotósuli",
+      "category": "alkotas",
+      "relationship": "bmi",
+      "period": "2025/26 tanév – tavaszi beszámoló",
+      "source": "https://www.vipach.at/",
+      "status": "historical-theme",
+      "relatedProgram": "fotoklub"
+    }
+  ],
+  "events": [
+    {
+      "id": "farsangi-bal-2026",
+      "title": "Grimm-mesék világa – BMI farsang",
+      "date": "2026-02-14",
+      "endDate": "2026-02-14",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/farsangi-bal-2026"
+    },
+    {
+      "id": "a-nagy-olumposzi-eposz",
+      "title": "A Nagy Olümposzi Eposz – saját gyerekmusical",
+      "date": "2026-02-15",
+      "endDate": "2026-02-15",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/a-nagy-olumposzi-eposz",
+      "report": "https://rolunk.at/kultura/a-papirtol-a-szinpadig-egy-gyerekmusical-margojara/"
+    },
+    {
+      "id": "hetvegi-iskolak",
+      "title": "Hétvégi Magyar Iskolák Találkozója – Budapest",
+      "date": "2026-02-27",
+      "endDate": "2026-02-27",
+      "status": "reported-participation",
+      "source": "https://rolunk.at/aktualis/hetvegi-magyar-iskolak-talalkozoja-budapesten/",
+      "note": "Pedagógusaink szakmai találkozón vettek részt."
+    },
+    {
+      "id": "csinaljuk-a-forradalmat",
+      "title": "CSINÁLJUK A FORRADALMAT!",
+      "date": "2026-03-15",
+      "endDate": "2026-03-15",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/csinaljuk-a-forradalmat"
+    },
+    {
+      "id": "fotoklub-marcius-17",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-03-17",
+      "endDate": "2026-03-17",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/fotoklub-marcius-17"
+    },
+    {
+      "id": "cashflow2",
+      "title": "Cashflow – pénzügyi tudatosság játékosan",
+      "date": "2026-03-21",
+      "endDate": "2026-03-21",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/cashflow2"
+    },
+    {
+      "id": "mesematine-popup",
+      "title": "MeseMatiné & Pop-up koncert",
+      "date": "2026-03-22",
+      "endDate": "2026-03-22",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/mesematine-popup"
+    },
+    {
+      "id": "vipach-24-03",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-03-24",
+      "endDate": "2026-03-24",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-24-03"
+    },
+    {
+      "id": "vipach-04-30",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-03-31",
+      "endDate": "2026-03-31",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-04-30"
+    },
+    {
+      "id": "vipach-04-14",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-04-14",
+      "endDate": "2026-04-14",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-04-14"
+    },
+    {
+      "id": "viragcsere-party",
+      "title": "Virágcsere Party – családi program",
+      "date": "2026-04-19",
+      "endDate": "2026-04-19",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/viragcsere-party",
+      "report": "https://rolunk.at/kultura/gyogyteak-es-fufejek-a-becsi-magyar-iskolaban/"
+    },
+    {
+      "id": "vipach-04-20",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-04-21",
+      "endDate": "2026-04-21",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-04-20"
+    },
+    {
+      "id": "04-28-vipach",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-04-28",
+      "endDate": "2026-04-28",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/04-28-vipach"
+    },
+    {
+      "id": "ruhacsere-party-2026",
+      "title": "Ruhacsere Party 2026",
+      "date": "2026-05-03",
+      "endDate": "2026-05-03",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/ruhacsere-party-2026"
+    },
+    {
+      "id": "vipach-05-04",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-05-05",
+      "endDate": "2026-05-05",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-05-04"
+    },
+    {
+      "id": "olvasshow-2026",
+      "title": "8. OlvaSHOW – olvasóvetélkedő",
+      "date": "2026-05-08",
+      "endDate": "2026-05-08",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/olvasshow-2026",
+      "report": "https://volksgruppen.orf.at/magyarok/stories/3353774/"
+    },
+    {
+      "id": "vipach-05-12",
+      "title": "VIPACH – modellfotózás, társat keresőknek",
+      "date": "2026-05-12",
+      "endDate": "2026-05-12",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-05-12"
+    },
+    {
+      "id": "vipach-05-19",
+      "title": "VIPACH – utcai modellfotózás",
+      "date": "2026-05-19",
+      "endDate": "2026-05-19",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-05-19"
+    },
+    {
+      "id": "modell-fotozas-tarsat-keresoknek",
+      "title": "VIPACH – divat- és modellfotózás",
+      "date": "2026-05-26",
+      "endDate": "2026-05-26",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/modell-fotozas-tarsat-keresoknek"
+    },
+    {
+      "id": "gimi-evadzaro",
+      "title": "Gimi Svung – Vali néni öröksége · évadzáró",
+      "date": "2026-06",
+      "endDate": "2026-06",
+      "status": "reported-partnership",
+      "source": "https://rolunk.at/aktualis/10-evvel-ezelott-nem-gondoltam-volna-hogy-a-nezok-majd-egyszer-svung-os-poloban-vonulnak-ki-video/",
+      "note": "A Gimi Svung saját színdarabját mutatta be; a pontos júniusi napot a riport nem adja meg."
+    },
+    {
+      "id": "vipach-06-02",
+      "title": "VIPACH – Városi Címlapsztori, gyerekeknek",
+      "date": "2026-06-02",
+      "endDate": "2026-06-02",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-06-02"
+    },
+    {
+      "id": "rumini",
+      "title": "Rumini - Ferrit szigeten 1. | 06.13.",
+      "date": "2026-06-13",
+      "endDate": "2026-06-13",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/rumini"
+    },
+    {
+      "id": "vipach-prater",
+      "title": "VIPACH – modellfotózás a Práterben",
+      "date": "2026-06-16",
+      "endDate": "2026-06-16",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/vipach-prater"
+    },
+    {
+      "id": "nyar-unnep-bmi-tanevzaro",
+      "title": "Nyár Ünnep – BMI tanévzáró",
+      "date": "2026-06-20",
+      "endDate": "2026-06-20",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/nyar-unnep-bmi-tanevzaro",
+      "report": "https://volksgruppen.orf.at/magyarok/stories/3359672/"
+    },
+    {
+      "id": "rumini-ferrit-szigeten-2",
+      "title": "Rumini - Ferrit szigeten 2. | 06.21",
+      "date": "2026-06-21",
+      "endDate": "2026-06-21",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/rumini-ferrit-szigeten-2"
+    },
+    {
+      "id": "boszorkany-cica",
+      "title": "A boszorkánycica musical",
+      "date": "2026-07-04",
+      "endDate": "2026-07-04",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/boszorkany-cica"
+    },
+    {
+      "id": "idoutazotabor",
+      "title": "Időutazó tábor",
+      "date": "2026-07-06",
+      "endDate": "2026-07-10",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/idoutazotabor",
+      "report": "https://volksgruppen.orf.at/magyarok/stories/3362096/"
+    },
+    {
+      "id": "meses-vilag-tabor-2026",
+      "title": "Mesés Világ tábor",
+      "date": "2026-07-13",
+      "endDate": "2026-07-17",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/meses-vilag-tabor-2026"
+    },
+    {
+      "id": "az-elemek-tanca",
+      "title": "Az Elemek Tánca – Musical Stúdió tábor",
+      "date": "2026-07-20",
+      "endDate": "2026-07-24",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/az-elemek-tanca"
+    },
+    {
+      "id": "becsi-amator-termeszetbuvar-nyari-tabor-2026-07-20-24",
+      "title": "Bécsi Amatőr Természetbúvár tábor",
+      "date": "2026-07-20",
+      "endDate": "2026-07-24",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/becsi-amator-termeszetbuvar-nyari-tabor-2026-07-20-24"
+    },
+    {
+      "id": "becscraft-nyari-tabor-2026-julius-27-31",
+      "title": "BécsCraft nyári tábor",
+      "date": "2026-07-27",
+      "endDate": "2026-07-31",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/becscraft-nyari-tabor-2026-julius-27-31"
+    },
+    {
+      "id": "gimi-dramatabor",
+      "title": "Film a színpadon – Nyári Drámatábor",
+      "date": "2026-08-17",
+      "endDate": "2026-08-21",
+      "status": "announced",
+      "source": "https://volksgruppen.orf.at/magyarok/stories/3366495/",
+      "note": "A nyári táborajánlóban szereplő augusztusi drámahét."
+    },
+    {
+      "id": "targyak-titkos-elete",
+      "title": "A tárgyak titkos élete",
+      "date": "2026-08-24",
+      "endDate": "2026-08-28",
+      "status": "announced",
+      "source": "https://rolunk.at/aktualis/nyari-taborok-ausztriaban-2026/",
+      "note": "Meghirdetett augusztusi vizuális alkotótábor; megtartásáról külön beszámolót még nem találtunk."
+    },
+    {
+      "id": "taltos-dob-gyerekeknek-becsben",
+      "title": "Táltos dob gyerekeknek Bécsben",
+      "date": "2026-09-27",
+      "endDate": "2026-09-27",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/taltos-dob-gyerekeknek-becsben"
+    },
+    {
+      "id": "oromzene-2026",
+      "title": "Együtt dobban Bécs",
+      "date": "2026-09-28",
+      "endDate": "2026-09-28",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/oromzene-2026"
+    },
+    {
+      "id": "rekreacio-2026",
+      "title": "ReKreáció",
+      "date": "2026-10-04",
+      "endDate": "2026-10-04",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/rekreacio-2026"
+    },
+    {
+      "id": "osztunder",
+      "title": "Az Ősztündér Kötényének Titka",
+      "date": "2026-10-17",
+      "endDate": "2026-10-17",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/osztunder"
+    },
+    {
+      "id": "csinaljuk-a-forradalmat-2026",
+      "title": "CSINÁLJUK A FORRADALMAT!",
+      "date": "2026-11-07",
+      "endDate": "2026-11-07",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/csinaljuk-a-forradalmat-2026"
+    },
+    {
+      "id": "spontan",
+      "title": "SPONTÁN – VIPACH közösségi fotókiállítás",
+      "date": "2026-11-15",
+      "endDate": "2026-11-21",
+      "status": "reported-partnership",
+      "source": "https://www.becsiszelet.at/post/spontan-fotokiallitas-megnyito-becs-2026",
+      "note": "A BMI-ből indult fotóklub 16 alkotó 20 művével mutatkozott be a CITYgalleryVIENNA-ban."
+    },
+    {
+      "id": "ruhacsere-party-2026-osz",
+      "title": "Ruhacsere Party 2026 | Ősz",
+      "date": "2026-11-22",
+      "endDate": "2026-11-22",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/ruhacsere-party-2026-osz"
+    },
+    {
+      "id": "1956-elmeselve",
+      "title": "1956 elmesélve – Be Smart Kids Club filmje az ÖIUS-konferencián",
+      "date": "2026-11-27",
+      "endDate": "2026-11-27",
+      "status": "reported-participation",
+      "source": "https://www.kozpontiszovetseg.at/post/1956-ujra-elmeselve-oius-konferencia-becs",
+      "note": "A november 25–27-i AMKI/ÖIUS-konferencia záróprogramjában a diákok New York-i magyarok interjúiból készített filmjét vetítették."
+    },
+    {
+      "id": "taltos-dob-es-oromzene-schwedenplatz",
+      "title": "Táltos dob és örömzene",
+      "date": "2026-11-28",
+      "endDate": "2026-11-28",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/taltos-dob-es-oromzene-schwedenplatz"
+    },
+    {
+      "id": "zene-terapia",
+      "title": "HANGOLÓDJ ÖNMAGADRA!",
+      "date": "2026-11-29",
+      "endDate": "2026-11-29",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/zene-terapia"
+    },
+    {
+      "id": "becsi-magyar-mikulas",
+      "title": "Télapóváró koncert Kovácsovics Fruzsinával",
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "status": "reported",
+      "source": "https://www.magyariskola.at/event-details/becsi-magyar-mikulas",
+      "report": "https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/"
+    },
+    {
+      "id": "narnia-6",
+      "title": "Kicsi Svung – Narnia Nyomában",
+      "date": "2026-12-06",
+      "endDate": "2026-12-06",
+      "status": "announced",
+      "source": "https://www.magyariskola.at/event-details/narnia-nyomaban",
+      "note": "Meghirdetett első előadás."
+    },
+    {
+      "id": "narnia-7",
+      "title": "Kicsi Svung – Narnia Nyomában",
+      "date": "2026-12-07",
+      "endDate": "2026-12-07",
+      "status": "announced",
+      "source": "https://www.magyariskola.at/event-details/narnia-nyomaban",
+      "note": "Meghirdetett második előadás."
+    },
+    {
+      "id": "narnia-graz",
+      "title": "Kicsi Svung – Narnia Nyomában, Graz",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "status": "announced-participation",
+      "source": "https://femconnectgraz.at/event/karacsonyi-delutan/",
+      "note": "A FemConnect Graz meghirdetett karácsonyi vendégelőadása."
+    },
+    {
+      "id": "adventi-bazar-2026",
+      "title": "Adventi Bazár",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "status": "archived-date",
+      "source": "https://www.magyariskola.at/event-details/adventi-bazar-2026"
+    }
+  ],
+  "pressArchive": [
+    {
+      "date": "2026-01-03",
+      "dateKind": "publicationDate",
+      "title": "Erős jelenlét 2026-ban is",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3336275/",
+      "publisher": "ORF Magyarok",
+      "type": "évkezdő visszatekintés",
+      "summary": "Évkezdés, a Központi Szövetség és a BMI tervei.",
+      "topic": "évkezdés",
+      "relatedIds": [],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-01-06",
+      "dateKind": "publicationDate",
+      "title": "Hírösszefoglaló: ez történt 2025 decemberében",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3336654/",
+      "publisher": "ORF Magyarok",
+      "type": "évkezdő visszatekintés",
+      "summary": "2026 januárjában megjelent visszatekintés az előző december fotókiállítására.",
+      "topic": "fotóklub",
+      "relatedIds": [
+        "fotoklub"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-02-03",
+      "dateKind": "publicationDate",
+      "title": "A kétnyelvűség ajándék",
+      "url": "https://rolunk.at/magazin/a-ketnyelvuseg-ajandek/",
+      "publisher": "Rólunk.at",
+      "type": "interjú / portré",
+      "summary": "Schneider Erzsébet seestadti magyaróráin keresztül a kétnyelvű nevelésről.",
+      "topic": "pedagógia",
+      "relatedIds": [
+        "seestadt"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-02-11",
+      "dateKind": "publicationDate",
+      "title": "BMI: a félév közben is lehet csatlakozni",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3341569/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "A tavaszi félév nyitott foglalkozásai, filmes műhely, gitár, ovi és iskola-előkészítés.",
+      "topic": "foglalkozások",
+      "relatedIds": [
+        "filmes",
+        "gitar",
+        "iskola-elokeszito",
+        "ovoda",
+        "becscraft"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "dateKind": "publicationDate",
+      "title": "Idén is Hétvégi Magyar Iskolák Találkozója",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3343911/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "A hétvégi magyar iskolák budapesti szakmai találkozója.",
+      "topic": "szakmai találkozó",
+      "relatedIds": [
+        "hetvegi-iskolak"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-03-02",
+      "dateKind": "publicationDate",
+      "title": "A papírtól a színpadig – egy gyerekmusical margójára",
+      "url": "https://rolunk.at/kultura/a-papirtol-a-szinpadig-egy-gyerekmusical-margojara/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A Musical Mesék csoport első saját musicaljének története.",
+      "topic": "musical",
+      "relatedIds": [
+        "mamut",
+        "a-nagy-olumposzi-eposz"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "dateKind": "publicationDate",
+      "title": "Hétvégi Magyar Iskolák Találkozója Budapesten",
+      "url": "https://rolunk.at/aktualis/hetvegi-magyar-iskolak-talalkozoja-budapesten/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A február 27-i diaszpórapedagógiai konferencia beszámolója.",
+      "topic": "szakmai találkozó",
+      "relatedIds": [
+        "hetvegi-iskolak"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "dateKind": "publicationDate",
+      "title": "Irodalmi pályázat és versolvasás Bécsben",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3345686/",
+      "publisher": "ORF Magyarok",
+      "type": "pedagógusportré",
+      "summary": "Lengyel Ferenc korábbi BMI-s szavalóverseny-szervező munkája a versolvasás kapcsán.",
+      "topic": "pedagógusaink",
+      "relatedIds": [],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "BMI ORF-archívum"
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "dateKind": "publicationDate",
+      "title": "Megemlékezések Ausztria-szerte",
+      "url": "https://rolunk.at/magazin/megemlekezesek-ausztria-szerte/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A Fecske Klub játékos 1848-as megemlékezése és közös alkotása.",
+      "topic": "március 15.",
+      "relatedIds": [
+        "fecskeklub",
+        "csinaljuk-a-forradalmat"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-04-24",
+      "dateKind": "publicationDate",
+      "title": "Gyógyteák és fűfejek a Bécsi Magyar Iskolában",
+      "url": "https://rolunk.at/kultura/gyogyteak-es-fufejek-a-becsi-magyar-iskolaban/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A családi virágcsere, kézműves és kertészeti program beszámolója.",
+      "topic": "virágcsere",
+      "relatedIds": [
+        "viragcsere-party"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-04-29",
+      "dateKind": "publicationDate",
+      "title": "Nyári táborok Ausztriában – 2026",
+      "url": "https://rolunk.at/aktualis/nyari-taborok-ausztriaban-2026/",
+      "publisher": "Rólunk.at",
+      "type": "programajánló",
+      "summary": "A nyári táborok meghirdetett programjai, köztük a két augusztusi alkotótábor.",
+      "topic": "táborok",
+      "relatedIds": [
+        "gimi-dramatabor",
+        "targyak-titkos-elete",
+        "idoutazotabor",
+        "meses-vilag-tabor-2026",
+        "az-elemek-tanca",
+        "becsi-amator-termeszetbuvar-nyari-tabor-2026-07-20-24",
+        "becscraft-nyari-tabor-2026-julius-27-31"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-05-11",
+      "dateKind": "publicationDate",
+      "title": "Rekordlétszám a 8. OlvaShow rendezvényén",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3353774/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "Az olvasóvetélkedőn 22 csapat és több mint 70 gyermek vett részt.",
+      "topic": "OlvaSHOW",
+      "relatedIds": [
+        "olvasshow-2026"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "dateKind": "publicationDate",
+      "title": "Az OlvaShow idén bállal varázsolta el a bécsi magyar gyerekeket",
+      "url": "https://rolunk.at/kultura/az-olvashow-iden-ballal-varazsolta-el-a-becsi-magyar-gyerekeket/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "Az OlvaSHOW közös irodalmi játékai és meséi.",
+      "topic": "OlvaSHOW",
+      "relatedIds": [
+        "olvasshow-2026"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-05-16",
+      "dateKind": "publicationDate",
+      "title": "Régi telefonok új élete – Digitális újrahasznosítás",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3354195/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "A digitális eszközök újrahasznosításáról és kreatív használatáról.",
+      "topic": "Be Smart Kids Club",
+      "relatedIds": [
+        "be-smart-kids"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "dateKind": "publicationDate",
+      "title": "Időutazástól a Minecraft világáig – nyári táborok",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3357751/",
+      "publisher": "ORF Magyarok",
+      "type": "programajánló",
+      "summary": "A nyári programkínálat az időutazástól a Minecraftig.",
+      "topic": "táborok",
+      "relatedIds": [
+        "idoutazotabor",
+        "meses-vilag-tabor-2026",
+        "az-elemek-tanca",
+        "becsi-amator-termeszetbuvar-nyari-tabor-2026-07-20-24",
+        "becscraft-nyari-tabor-2026-julius-27-31"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-06-10",
+      "dateKind": "publicationDate",
+      "title": "„A fiataloknak ma már bizonyíték kell” – egy bécsi kreatív közösség új generációt épít",
+      "url": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A Be Smart Kids Club indulása és magyar nyelvű digitális alkotóprojektjei.",
+      "topic": "Be Smart Kids Club",
+      "relatedIds": [
+        "be-smart-kids"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "dateKind": "publicationDate",
+      "title": "Nyár Ünnep és évzáró a BMI-ben",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3359672/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "A Nyár Ünnep, óvodai évzáró, néptánc, dobolás és a tanév áttekintése.",
+      "topic": "évzáró",
+      "relatedIds": [
+        "ovoda",
+        "napraforgocskak",
+        "vilagfa",
+        "nyar-unnep-bmi-tanevzaro"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-07-02",
+      "dateKind": "publicationDate",
+      "title": "„A jogok megvannak – csak nem érvényesítik őket”",
+      "url": "https://www.becsinaplo.at/post/a-jogok-megvannak-csak-nem-ervenyesitik-oket",
+      "publisher": "Bécsi Napló",
+      "type": "sajtómegjelenés",
+      "summary": "Andrea Seidler és Somogyi Attila beszélgetése a magyar oktatásról és a kétnyelvű iskola ügyéről.",
+      "topic": "magyar oktatás",
+      "relatedIds": [
+        "seestadt"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Bécsi Napló, közvetlen cikk és publikációs metaadat"
+      ],
+      "altLanguage": {
+        "de": "https://www.becsinaplo.at/post/die-rechte-sind-da-aber-sie-werden-nicht-durchgesetzt"
+      }
+    },
+    {
+      "date": "2026-07-10",
+      "dateKind": "publicationDate",
+      "title": "Időutazó táborozók a BMI-ben",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3362096/",
+      "publisher": "ORF Magyarok",
+      "type": "sajtómegjelenés",
+      "summary": "Az időutazó táborban a gyerekek korokat és jövőbeli ötleteket jelenítettek meg.",
+      "topic": "Időutazó tábor",
+      "relatedIds": [
+        "idoutazotabor"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "korábbi éves beszámoló"
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "dateKind": "publicationDate",
+      "title": "„10 évvel ezelőtt nem gondoltam volna, hogy a nézők majd egyszer SVUNG-os pólóban vonulnak ki”",
+      "url": "https://rolunk.at/aktualis/10-evvel-ezelott-nem-gondoltam-volna-hogy-a-nezok-majd-egyszer-svung-os-poloban-vonulnak-ki-video/",
+      "publisher": "Rólunk.at",
+      "type": "partnerprogram beszámolója",
+      "summary": "A Kicsi Svung Rumini-adaptációja és a Gimi Svung saját darabja, a Vali néni öröksége.",
+      "topic": "színházi évadzáró",
+      "relatedIds": [
+        "gimi-evadzaro",
+        "kicsi-svung",
+        "gimi-svung"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "DÖR sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "dateKind": "publicationDate",
+      "title": "12 éve ingázik Bezenyéről Bécsbe, hogy magyarul tanítsa a gyerekeket",
+      "url": "https://rolunk.at/kultura/12-eve-ingazik-bezenyerol-becsbe-hogy-magyarul-tanitsa-a-gyerekeket/",
+      "publisher": "Rólunk.at",
+      "type": "interjú / portré",
+      "summary": "Kiss Ágnes pedagógus magyar nyelvű oktatómunkája Bécsben.",
+      "topic": "magyar nyelvi oktatás",
+      "relatedIds": [
+        "schweden-1",
+        "schweden-2"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "dateKind": "publicationDate",
+      "title": "Időgéppel játszottak a BMI táborában",
+      "url": "https://rolunk.at/aktualis/idogeppel-jatszottak-a-bmi-taboraban/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "Közös alkotás és történelmi kaland a nyári időutazás során.",
+      "topic": "Időutazó tábor",
+      "relatedIds": [
+        "idoutazotabor"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "dateKind": "publicationDate",
+      "title": "Nyári színjátszó-tábor gimiseknek",
+      "url": "https://volksgruppen.orf.at/magyarok/stories/3366495/",
+      "publisher": "ORF Magyarok",
+      "type": "programajánló",
+      "summary": "A Film a színpadon című augusztusi drámatábor meghirdetése.",
+      "topic": "drámatábor",
+      "relatedIds": [
+        "gimi-dramatabor"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "BMI ORF-archívum"
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "dateKind": "publicationDate",
+      "title": "Magyar szó, közös játék – nyári táborok a Bécsi Magyar Iskolában",
+      "url": "https://www.becsinaplo.at/post/magyar-szo-kozos-jatek-nyari-taborok-a-becsi-magyar-iskolaban",
+      "publisher": "Bécsi Napló",
+      "type": "sajtómegjelenés",
+      "summary": "A Mesés világ és az Időutazó tábor megvalósulása, valamint a Musical tábor és a visszatérő gyermekközösség.",
+      "topic": "nyári táborok",
+      "relatedIds": [
+        "kicsi-svung",
+        "idoutazotabor",
+        "meses-vilag-tabor-2026",
+        "az-elemek-tanca",
+        "becsi-amator-termeszetbuvar-nyari-tabor-2026-07-20-24",
+        "becscraft-nyari-tabor-2026-julius-27-31"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Bécsi Napló, közvetlen cikk és publikációs metaadat"
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "dateKind": "publicationDate",
+      "title": "A magyar nyelvhez jó dolgok kapcsolódnak – óvodai foglalkozások Bécsben és Badenben",
+      "url": "https://rolunk.at/nepcsoportunk/a-magyar-nyelvhez-jo-dolgok-kapcsolodnak-ovodai-foglalkozasok-becsben-es-badenben/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "Óvodai magyar nyelvi élmények a Schwedenplatzon és Badenben.",
+      "topic": "óvodai foglalkozások",
+      "relatedIds": [
+        "ovoda",
+        "ovoda-baden"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "dateKind": "publicationDate",
+      "title": "Hamarosan becsengetnek!",
+      "url": "https://rolunk.at/aktualis/hamarosan-becsengetnek/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "Az új tanév és a fiatalok által fejlesztett Programválasztó.",
+      "topic": "új tanév, Programválasztó",
+      "relatedIds": [
+        "be-smart-kids"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "dateKind": "publicationDate",
+      "title": "Magyar oktatás Bécsben",
+      "url": "https://www.becsinaplo.at/post/tobb-mint-egyesuleti-iskolak-a-magyaroktatas-uj-utjai-becsben",
+      "publisher": "Bécsi Napló",
+      "type": "sajtómegjelenés",
+      "summary": "A bécsi magyar oktatás három intézményi útja és a Be Smart Kids Club Programválasztója.",
+      "topic": "magyar oktatás, Programválasztó",
+      "relatedIds": [
+        "be-smart-kids",
+        "ovoda",
+        "iskola-baden"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Bécsi Napló, közvetlen cikk és publikációs metaadat"
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "dateKind": "publicationDate",
+      "title": "Idén először Badenben is indít csoportot a BMI",
+      "url": "https://rolunk.at/aktualis/iden-eloszor-badenben-is-indit-csoportot-a-bmi/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "Új badeni magyar nyelvi csoport, a bécsi csoportok folytatásával.",
+      "topic": "Baden",
+      "relatedIds": [
+        "iskola-baden"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum",
+        "Ökoszisztéma intézményi sajtóarchívum"
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "dateKind": "publicationDate",
+      "title": "„Feladatunk, hogy támogassuk a népcsoportot, és a diaszpórát befogadjuk” – Köztünk #1",
+      "url": "https://rolunk.at/nepcsoportunk/seidler-andrea-koztunk-1/",
+      "publisher": "Rólunk.at",
+      "type": "interjú / portré",
+      "summary": "Interjú Seidler Andreával az ausztriai magyar közösség és az oktatás szerepéről.",
+      "topic": "iskolánk közössége",
+      "relatedIds": [],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "dateKind": "publicationDate",
+      "title": "Amikor a pillanatból kiállítás születik – megnyílt a SPONTÁN fotókiállítás Bécsben",
+      "url": "https://www.becsiszelet.at/post/spontan-fotokiallitas-megnyito-becs-2026/",
+      "publisher": "Bécsi Szelet",
+      "type": "saját magazin",
+      "summary": "A BMI fotóklubjából indult VIPACH harmadik közösségi fotókiállítása.",
+      "topic": "SPONTÁN",
+      "relatedIds": [
+        "spontan",
+        "fotoklub"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Bécsi Szelet"
+      ],
+      "altLanguage": {
+        "de": "https://www.becsiszelet.at/de/post/spontan-fotoausstellung-eroeffnung-wien-2026/"
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "dateKind": "publicationDate",
+      "title": "„Nagyon fontos lenne, hogy visszajelezzenek a munkánkról”- Köztünk #3",
+      "url": "https://rolunk.at/kultura/nagyon-fontos-lenne-hogy-visszajelezzenek-a-munkankrol-koztunk-3/",
+      "publisher": "Rólunk.at",
+      "type": "interjú / portré",
+      "summary": "Bajka Kinga Csengele beszélgetése az egyesületi élet és pedagógusi munka kihívásairól.",
+      "topic": "pedagógusaink",
+      "relatedIds": [],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk BMI címkearchívum"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "dateKind": "eventDate",
+      "title": "Ruhacsere party- Bécsi Magyar Iskola",
+      "url": "https://rolunk.at/esemenyek/ruhacsere-party-becsi-magyar-iskola/?occurrence=2026-11-22",
+      "publisher": "Rólunk.at",
+      "type": "programajánló",
+      "summary": "Az őszi ruhacsere programajánlója.",
+      "topic": "ruhacsere",
+      "relatedIds": [
+        "ruhacsere-party-2026-osz"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk programajánló"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateKind": "publicationDate",
+      "title": "1956 újra elmesélve – az ÖIUS konferenciája Bécsben",
+      "url": "https://www.kozpontiszovetseg.at/post/1956-ujra-elmeselve-oius-konferencia-becs/",
+      "publisher": "Központi Szövetség",
+      "type": "szervezeti beszámoló",
+      "summary": "Az ÖIUS-konferencia zárásán a Be Smart Kids Club dokumentumfilmje is bemutatkozott.",
+      "topic": "1956 – Be Smart Kids Club",
+      "relatedIds": [
+        "1956-elmeselve",
+        "be-smart-kids"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Központi Szövetség"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dateKind": "publicationDate",
+      "title": "A tudomány nem az emlékezet ellenfele",
+      "url": "https://rolunk.at/kultura/a-tudomany-nem-az-emlekezet-ellenfele/",
+      "publisher": "Rólunk.at",
+      "type": "partnerprogram beszámolója",
+      "summary": "Független sajtóbeszámoló az 1956-os tudományos konferenciáról és a diákfilm bemutatójáról.",
+      "topic": "1956 – Be Smart Kids Club",
+      "relatedIds": [
+        "1956-elmeselve",
+        "be-smart-kids"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "Rólunk, független riport"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dateKind": "publicationDate",
+      "title": "Mikulásváró koncert Kovácsovics Fruzsival",
+      "url": "https://rolunk.at/magazin/mikulasvaro-koncert-kovacsovics-fruzsival/",
+      "publisher": "Rólunk.at",
+      "type": "sajtómegjelenés",
+      "summary": "A BMI, az Iskolaegyesület és az AMAPED közös, ötödik városházi Mikulás-ünnepe.",
+      "topic": "Mikulás-ünnep",
+      "relatedIds": [
+        "becsi-magyar-mikulas"
+      ],
+      "checkedAt": "2026-12-31",
+      "discoverySources": [
+        "korábbi éves beszámoló"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Be Smart Kids Club",
+      "url": "https://rolunk.at/aktualis/a-fiataloknak-ma-mar-bizonyitek-kell-egy-becsi-kreativ-kozosseg-uj-generaciot-epit/",
+      "role": "magyar nyelvű digitális alkotóműhely"
+    },
+    {
+      "name": "’56 a jövő szemével",
+      "url": "https://1956.vipach.at/",
+      "role": "történeti projekt; dokumentumfilm az ÖIUS-konferencián"
+    },
+    {
+      "name": "Programválasztó",
+      "url": "https://programvalaszto.magyariskola.at/",
+      "role": "az iskolai és partnerprogramok könnyebb megtalálása"
+    },
+    {
+      "name": "Diaszpóra Térkép (DÖR)",
+      "url": "https://www.diaszporaterkep.hu/",
+      "role": "a magyar közösségek felkutatása a Be Smart Kids Club csapatával"
+    },
+    {
+      "name": "Tanárok és foglalkozásvezetők",
+      "url": "https://tanarok.magyariskola.at/",
+      "role": "az iskola szakmai közösségének bemutatása"
+    },
+    {
+      "name": "ORBITA",
+      "url": "https://orbita.magyariskola.at/",
+      "role": "ingyenes, magyar nyelvű kísérleti csillagászati tanulási alkalmazás"
+    }
+  ],
+  "schoolWiki": "https://hu.wikipedia.org/wiki/B%C3%A9csi_Magyar_Iskola",
+  "basis": "A 2026-os naptári áttekintés különbözik a 2025/26 tanévtől. A jegy nem egyedi személy vagy igazolt részvétel. A partneri szerep és a tervezett program külön jelölve.",
+  "sourceRepos": {
+    "okoszisztema": "f0416ffd6b96e0ba8ef36cae71cab82e54389351",
+    "BMIPROGRAM": "a7d9a243912de92ad9251ce7ebc41b08685140f0",
+    "annualBase": "bd8140a46e6656b1c777db415c30e050a8065476"
+  }
+}
