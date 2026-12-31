@@ -115,12 +115,14 @@ assert "<script" not in (root/"assets/orbita-icon.svg").read_text()
 print("ORBITA: official local logo, accessible dialog, direct app destination, same entity ID and first jubilee app label.")
 expected_headlines = [("1000+", "résztvevő"), ("39", "esemény"), ("33", "féle foglalkozás"), ("27", "tanár")]
 assert [(x["value"], x["label"]) for x in editorial["headlineMetrics"]] == expected_headlines
-assert re.findall(r'<(?:div|a) class="report-stat(?: report-stat-link)?"[^>]*><strong>([^<]+)</strong><span>([^<]+)</span></(?:div|a)>', body) == expected_headlines
-assert re.findall(r'<a class="report-stat report-stat-link" href="([^"]+)"><strong>([^<]+)</strong><span>([^<]+)</span></a>', body) == [
+assert re.findall(r'<a class="report-stat report-stat-link" href="([^"]+)"[^>]*><strong>([^<]+)</strong><span class="stat-label26">([^<]+) <svg class="stat-arrow26"', body) == [
+    ('#resztvevo-2026','1000+','résztvevő'),
     ('https://www.magyariskola.at/multbeli-esemenyek','39','esemény'),
     ('https://programvalaszto.magyariskola.at/','33','féle foglalkozás'),
     ('https://tanarok.magyariskola.at/','27','tanár')]
-assert '<div class="report-stat"><strong>1000+</strong><span>résztvevő</span></div>' in body
+assert body.count('class="stat-arrow26"') == 4
+assert 'id="resztvevo-2026"' in body
+assert '<span class="jubilee-name26">40 éves a Bécsi Magyar Iskola</span>' in body
 assert len(editorial["programs"]) - sum(bool(x.get("relatedProgram")) for x in editorial["programs"]) == 33
 assert editorial["sourceRepos"]["BMITANAROK"] == "35f3f6df7db2ba6b5df79c9792da0d3bc043deb3"
 assert "jegyalapú becslés, nem egyedi létszám" in body
