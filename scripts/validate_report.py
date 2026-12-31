@@ -94,3 +94,16 @@ for fn in ("llms.txt","ai.txt","README.md"):
     assert school_id in txt and legacy in txt and "calendar-2026.json" in txt and "1,028" in txt
     assert "40 éves a Bécsi Magyar Iskola" in txt and "2027" in txt
 print("BMI report: 39 distinct ended records, 29 programme types, 261 scoped date entries; separate metrics, entity alias, assets, HTML, JSON and sitemap all validated.")
+editorial = read_json("annual-editorial-2026.json")
+press = editorial["pressArchive"]
+assert len(press) == 35 and len({x["url"] for x in press}) == 35
+assert [x["date"] for x in press] == sorted(x["date"] for x in press)
+assert all(x["url"] in p.links and x["checkedAt"] == "2026-12-31" for x in press)
+assert len(editorial["programs"]) == 36 and len({x["id"] for x in editorial["programs"]}) == 36
+assert len(editorial["events"]) == 48 and len({x["id"] for x in editorial["events"]}) == 48
+assert all(("program-"+i in p.ids or "event-"+i in p.ids) for x in press for i in x["relatedIds"])
+assert all(x["source"] in p.links for x in editorial["programs"]+editorial["events"])
+assert editorial["schoolWiki"] in p.links
+assert "https://2026.magyariskola.at/annual-editorial-2026.json" in locs
+assert "RSVP" not in body.split('<section id="calendar2026"')[1].split('</section>')[0]
+print("Editorial archive: 35 dated articles, 36 programme entries, 48 timeline entries; all linked and verified.")
