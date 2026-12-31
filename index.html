@@ -820,13 +820,24 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:480px){.chapter26>summary{padding:15px 14px}.chapter26-content{padding:0 12px 14px}.motion26{right:0}.bottom26 a,.bottom26 button{font-size:11px}}
 @media(max-height:500px){:root{--nav-height26:calc(48px + env(safe-area-inset-bottom))}.bottom26 a,.bottom26 button{flex-direction:row}.mast26{padding:8px 0}.hero-logo{width:42px}}
 @media print{body{padding:0}.mast-shell26,.bottom26,.motion26,.skip26{display:none}.chapter26{break-inside:avoid}}
+
+/* Unbroken identity and actionable labels; all four links keep the complete card as their tap target. */
+.jubilee-top .jubilee-name26{color:inherit;white-space:nowrap;font-size:inherit;letter-spacing:inherit;line-height:1.35}
+.jubilee-top .jubilee-date26{white-space:nowrap}
+footer .fbrand{white-space:nowrap;font-size:clamp(10px,3.25vw,1.05rem);line-height:1.4}
+.report-stat .stat-label26{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;min-width:0}
+.stat-arrow26{width:1.05em;height:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.report-nav a,.bottom26 a,.bottom26 button,.jubilee-wiki{white-space:nowrap}
+.jubilee-wiki{max-width:100%;font-size:clamp(10px,2.95vw,16px);padding-inline:clamp(8px,2.5vw,20px)}
+@media(max-width:620px){.mast26 .jubilee-top{flex:1;max-width:none;font-size:clamp(10px,2.9vw,14px);gap:6px}.mast26 .hero-logo{width:clamp(38px,11vw,58px)}.mast26 .jubilee-date26{font-size:clamp(9px,2.4vw,11px)}.report-stat .stat-label26{font-size:clamp(11px,3.2vw,14px);gap:4px}.report-stat{min-width:0}}
+@media(max-width:350px){.mast-shell26{padding-inline:max(4vw,env(safe-area-inset-left)) max(4vw,env(safe-area-inset-right))}.mast26{gap:4px}.mast26 .jubilee-top{font-size:10px;gap:5px}.report-quick-links{gap:3px}.report-stat{padding-inline:9px}.report-stat .stat-label26{font-size:11px;gap:3px}.jubilee-wiki{max-width:calc(100% + 24px);margin-inline:-12px}}
 </style>
 
 </head>
 <body id="top">
 <a class="skip26" href="#calendar2026">Ugrás a beszámolóhoz</a>
 <header class="mast-shell26"><div class="mast26">
-<div class="jubilee-top"><img class="hero-logo" src="assets/bmi-40-zold-arany.webp" alt="Bécsi Magyar Iskola jubileumi zöld-arany logója, 1987–2027" width="512" height="512" fetchpriority="high"><div>40 éves a Bécsi Magyar Iskola<span>1987–2027</span></div></div>
+<div class="jubilee-top"><img class="hero-logo" src="assets/bmi-40-zold-arany.webp" alt="Bécsi Magyar Iskola jubileumi zöld-arany logója, 1987–2027" width="512" height="512" fetchpriority="high"><div><span class="jubilee-name26">40 éves a Bécsi Magyar Iskola</span><span class="jubilee-date26">1987–2027</span></div></div>
 <nav class="report-quick-links" aria-label="Jubileumi alkalmazás és támogatás">
 <a class="orbita-launcher" id="orbitaLauncher" href="https://orbita.magyariskola.at/" aria-label="ORBITA – a 2027-es jubileumi oktatási alkalmazás bemutatása" aria-haspopup="dialog" aria-controls="orbitaIntro">
   <img src="assets/orbita-icon.svg" alt="ORBITA saját logója" width="36" height="36"><span>ORBITA<small>2027 · jubileum</small></span>
@@ -905,10 +916,10 @@ html:has(dialog[open]){overflow:hidden}
 <section id="calendar2026" class="annual-report">
 <div class="section-head"><span class="eyebrow">2026 · éves visszatekintés</span><h2>Egy év, amelyben a magyar szó élménnyé vált</h2><p>Gyerekek, szülők, fiatalok és felnőttek találkoztak a foglalkozásainkon, a színpadon, a táborainkban és közösségi rendezvényeinken. Együtt tanultunk, alkottunk és ünnepeltünk Bécsben, Badenben és online.</p></div>
 <div class="report-stats">
-<div class="report-stat"><strong>1000+</strong><span>résztvevő</span></div>
-<a class="report-stat report-stat-link" href="https://www.magyariskola.at/multbeli-esemenyek"><strong>39</strong><span>esemény</span></a>
-<a class="report-stat report-stat-link" href="https://programvalaszto.magyariskola.at/"><strong>33</strong><span>féle foglalkozás</span></a>
-<a class="report-stat report-stat-link" href="https://tanarok.magyariskola.at/"><strong>27</strong><span>tanár</span></a>
+<a class="report-stat report-stat-link" href="#resztvevo-2026" aria-label="1000+ résztvevő – a számítás alapja"><strong>1000+</strong><span class="stat-label26">résztvevő <svg class="stat-arrow26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></span></a>
+<a class="report-stat report-stat-link" href="https://www.magyariskola.at/multbeli-esemenyek"><strong>39</strong><span class="stat-label26">esemény <svg class="stat-arrow26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></span></a>
+<a class="report-stat report-stat-link" href="https://programvalaszto.magyariskola.at/"><strong>33</strong><span class="stat-label26">féle foglalkozás <svg class="stat-arrow26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></span></a>
+<a class="report-stat report-stat-link" href="https://tanarok.magyariskola.at/"><strong>27</strong><span class="stat-label26">tanár <svg class="stat-arrow26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></span></a>
 </div>
 <p class="stat-note26">A résztvevőszám jegyalapú becslés, nem egyedi létszám. A tanári szám a 2026/27-es névsorra vonatkozik.</p>
 <p class="report-intro">Több mint ezer programélményre váltottatok jegyet. Köszönjük, hogy ennyiszer velünk töltöttétek az időt! A tavaszi tanévben körülbelül 25 kurzusunk volt; ősszel tovább bővült a foglalkozások és a közös alkotás kínálata.</p>
@@ -1096,7 +1107,7 @@ html:has(dialog[open]){overflow:hidden}
 <article class="report-highlight"><h4><a href="https://orbita.magyariskola.at/">ORBITA</a></h4><p>ingyenes, magyar nyelvű kísérleti csillagászati tanulási alkalmazás</p></article>
 </div>
 </div></details>
-<details class="report-method"><summary>Adatforrások és értelmezés</summary><p>A beszámoló dátumozott rendezvényeinek jegyszáma több foglalást is tartalmazhat ugyanattól a személytől. A jegyszámot nem tekintjük egyedi résztvevőszámnak. A meghirdetett és a sajtóban dokumentált események elkülönülnek. A 1000+ résztvevő a 1028 értékesített jegyen alapuló közelítő mutató, nem igazolt tényleges jelenlét vagy egyedi ember. A 39 esemény dátumozott lezárt nyilvántartási rekord. A 33 foglalkozástípust a 29 őszi és a négy különálló korábbi programból számítottuk (a három kapcsolódó tavaszi bejegyzést nem számoltuk újra; a partnerprogramok is szerepelnek). A 27 tanár a <a href="https://tanarok.magyariskola.at/">2026/27-es tanári és foglalkozásvezetői névsor</a> 27 szakmai profilja. Az eredeti <a href="calendar-2026.json">2026-os forrásadatok</a> és az <a href="annual-editorial-2026.json">éves szerkesztett adatbázis</a> elérhetők.</p></details>
+<details class="report-method" id="resztvevo-2026"><summary>Adatforrások és értelmezés</summary><p>A beszámoló dátumozott rendezvényeinek jegyszáma több foglalást is tartalmazhat ugyanattól a személytől. A jegyszámot nem tekintjük egyedi résztvevőszámnak. A meghirdetett és a sajtóban dokumentált események elkülönülnek. A 1000+ résztvevő a 1028 értékesített jegyen alapuló közelítő mutató, nem igazolt tényleges jelenlét vagy egyedi ember. A 39 esemény dátumozott lezárt nyilvántartási rekord. A 33 foglalkozástípust a 29 őszi és a négy különálló korábbi programból számítottuk (a három kapcsolódó tavaszi bejegyzést nem számoltuk újra; a partnerprogramok is szerepelnek). A 27 tanár a <a href="https://tanarok.magyariskola.at/">2026/27-es tanári és foglalkozásvezetői névsor</a> 27 szakmai profilja. Az eredeti <a href="calendar-2026.json">2026-os forrásadatok</a> és az <a href="annual-editorial-2026.json">éves szerkesztett adatbázis</a> elérhetők.</p></details>
 </section>
 <section id="video">
   <div class="section-head reveal">
