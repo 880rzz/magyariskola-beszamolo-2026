@@ -12,6 +12,14 @@ with sync_playwright() as pw:
         p.route('https://**',lambda route:route.abort());errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url,wait_until='domcontentloaded')
         p.wait_for_function("document.querySelector('.hero-logo').naturalWidth===512")
         assert p.locator('.report-stat').count()==4 and p.locator('.press-entry').count()==34
+        intro=p.locator('.hero .cover-intro26');assert intro.is_visible()
+        assert intro.locator('p').count()==4 and intro.locator('p').first.inner_text()=='Sziasztok!'
+        assert 'meglep, mennyi minden történt' in intro.inner_text()
+        assert intro.evaluate("el=>el.scrollWidth<=el.clientWidth+1"),width
+        cta=intro.locator('a.cover-cta26');assert cta.get_attribute('href')=='#calendar2026'
+        assert cta.bounding_box()['height']>=44
+        cta.focus();p.keyboard.press('Enter');assert p.evaluate('location.hash')=='#calendar2026'
+        p.evaluate('history.replaceState(null,"",location.pathname);window.scrollTo(0,0)')
         assert p.locator('#ferris26 .cabin26').count()==16
         assert p.locator('.ride').evaluate('el=>getComputedStyle(el).animationName')=='none'
         assert p.locator('.cabin26').first.evaluate('el=>getComputedStyle(el).animationName')=='none'
